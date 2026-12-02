@@ -100,7 +100,7 @@ Lifesight is not a single-method tool, and it is not AI added onto a reporting s
 
 ## How long does it take to set up?
 
-Data OS gets your data model-ready in days rather than weeks. Integrating data, building and calibrating the model, and validating it before handover generally takes under five weeks, depending on the complexity of your data. Our marketing science team supports you throughout implementation.
+Data OS gets your data model-ready in days rather than weeks. Integrating data, building and calibrating the model, and validating it before handover generally takes one week when data is ready, depending on the complexity of your data. Our marketing science team supports you throughout implementation.
 
 ## Is the platform privacy compliant?
 
