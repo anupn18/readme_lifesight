@@ -372,18 +372,24 @@ Note the tool name and any support reference in the error, then contact Lifesigh
 
 **What Claude receives:** only the results of the tools it uses, from the workspace you've selected, and only within your permissions. Lifesight reads your workspace using your sign-in. Your marketing data warehouse is read by Lifesight using its own service credentials, limited to your workspace's dataset.
 
-**What Lifesight receives and stores:** the inputs to each tool request, along with the results. These are saved in a thread linked to your account and workspace. Lifesight also keeps one audit record per request. Each record shows:
+**What Lifesight receives and stores:** Lifesight receives the inputs supplied with tool requests. Some operations save inputs, results and feedback in task records associated with your account and workspace.&#x20;
+
+Each record shows:
 
 - Who made the request
 - Which workspace, assistant and tool were used
 - A one-way digest of the inputs
 - The result and how long it took
 
+**Figure checking:&#x20;**&#x57;hen check_figures is called, draft answer text is sent to Lifesight for transient checking against previously recorded results. Lifesight does not retain the draft or the draft-containing check response after the request, including in thread history or server operational logs.&#x20;
+
+The separate per-call audit contains operational metadata and an argument digest, rather than draft text. -where should i add this bfore or after bullets
+
 The audit record doesn't include the inputs themselves.
 
 **What Lifesight does not receive:** the rest of your conversation with the assistant, your other files, or your other connected services.
 
-**How long data is kept:** threads and audit records are kept for two years.
+**How long data is kept:** Our retention policy for retained connector threads and audit records is two years. This does not apply to transient figure-check drafts or draft-containing responses. For access to or deletion of Lifesight-held connector records, contact [privacy@lifesight.io](mailto:privacy@lifesight.io). Archiving a thread or disconnecting the connector does not erase existing records.
 
 **Sign-in:** uses OAuth 2.1 with PKCE. No API key is created or stored. The assistant never sees your Lifesight password.
 
