@@ -383,7 +383,7 @@ Each record shows:
 
 **Figure checking:&#x20;**&#x57;hen check_figures is called, draft answer text is sent to Lifesight for transient checking against previously recorded results. Lifesight does not retain the draft or the draft-containing check response after the request, including in thread history or server operational logs.&#x20;
 
-The separate per-call audit contains operational metadata and an argument digest, rather than draft text. -where should i add this bfore or after bullets
+The separate per-call audit contains operational metadata and an argument digest, rather than draft text.&#x20;
 
 The audit record doesn't include the inputs themselves.
 
