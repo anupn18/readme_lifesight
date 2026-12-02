@@ -353,4 +353,4 @@ Causal attribution applies incrementality factors from MMM and Experiments to at
 
 ## What is the timeline to implement MMM?
 
-MMM typically takes about 30 days from the day your data is available. View the [timeline](https://docs.google.com/spreadsheets/d/1ujaREF4Ihd8JHMkOApVIom4N8HmwTtYJy09Q7ixbibA/edit?usp=sharing).
+MMM typically takes about 30 days from the day your data is available. View the [timeline](https://drive.google.com/file/d/1dn0Lv0hWJpKOSEsITFueTBpJXGybAmU8/view?usp=sharing).
