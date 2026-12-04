@@ -4,7 +4,7 @@ excerpt: >-
   Start from a ready-made dashboard, report or deck, built from your own
   workspace data in a few clicks.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   title: Start an artifact from a template in Lifesight
   description: >-

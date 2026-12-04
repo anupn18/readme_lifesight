@@ -4,7 +4,7 @@ excerpt: >-
   Live dashboards read your workspace data every time they open, so the figures
   you share are always the latest.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   title: Build and share live dashboards in Lifesight
   description: >-
