@@ -4,7 +4,7 @@ excerpt: >-
   Build live dashboards, reports and decks from your workspace data, upload the
   files you already have, and keep them all in one library your team can share.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   title: Create, organize and share Artifacts in Lifesight
   description: >-
