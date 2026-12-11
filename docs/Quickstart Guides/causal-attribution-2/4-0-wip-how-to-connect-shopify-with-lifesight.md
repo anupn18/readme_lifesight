@@ -8,89 +8,109 @@ hidden: true
 metadata:
   robots: noindex
 ---
-Shopify is where your sales get recorded. For most ecommerce brands, it holds the number every model should explain: revenue that actually landed, not revenue an ad platform claims.
+Connect your Shopify store to Lifesight with one approval and measure on revenue counted the way your business counts it. Lifesight loads three years of orders and customers, then reads new and changed orders every hour. MMM, experiments, attribution, dashboards and Ask all work from the same numbers.
 
-Connecting Shopify gives Lifesight the outcome side of measurement. Your ad platforms tell Lifesight what you spent. Shopify tells it what you sold. Marketing Mix Modeling, geo experiments and causal attribution all measure against it.
+_\[Image: Shopify in Data > Integrations. Screenshot needed once Shopify is live in PRD]_
 
-## What Lifesight brings in
+## What Lifesight brings in from your store
 
-Lifesight reads order data from your store and rolls it up to the daily level your models use.
+| Data                       | What you get                                                                                                                                 |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Order and customer history | The last three years, counted from the date each order was processed                                                                         |
+| Ongoing updates            | New and changed orders every hour. Refunds, edits and cancellations update the day the order was placed.                                     |
+| Location                   | Store, shipping or billing address, down to postcode and US DMA (Designated Market Area, a TV market region) where address data is available |
+| Product and sales channel  | The products in each order and the channel it was sold through                                                                               |
+| Customer segment           | New or returning, and lifetime value band, as of the order                                                                                   |
+| Currency                   | Amounts in your workspace's reporting currency, converted on the order's date                                                                |
+| Storefront events          | 13 storefront and checkout events from the Lifesight Web Pixel, for attribution                                                              |
 
-| Data type           | Examples                                                       |
-| ------------------- | -------------------------------------------------------------- |
-| Sales metrics       | Orders, Gross Sales, Discounts, Returns, Net Sales, Total Sales |
-| Customer metrics    | New Customers, Returning Customers                             |
-| Order dimensions    | Order Date, Sales Channel, Currency                            |
-| Location dimensions | Country, Region, City                                          |
-| Product dimensions  | Product, Product Type, Vendor                                  |
-
-Because every Shopify order carries a location, Lifesight can read sales by market. That is what geo experiments need to compare test and control regions.
+Deleted orders are removed when Shopify sends its delete notice, and daily checks catch anything an hourly read missed.
 
 ## Before you start
 
-You need:
+- **Access:** you need permission to install apps on the store. If you can't install apps, for example as an agency, you can send the approval link to the store owner.
+- **One store per workspace:** each workspace connects to one Shopify store.
+- **Permissions:** Lifesight asks for nine permissions, each explained before you approve. Eight are read-only: orders, orders older than 60 days, customers, products, store locations, markets, customer merges and storefront events. One adds the Lifesight Web Pixel. Lifesight never changes your orders, products or customers.
 
-- A Shopify login that can approve app permissions for the store. The store owner, or a staff account with app permissions, works.
-- Permission to manage integrations in your Lifesight workspace.
+## Connect your Shopify store
 
-If you run more than one store, for example one per region, connect each store separately.
+1. Go to **Data > Integrations** and pick **Shopify**.
+2. Enter your store's address.
+3. Approve Lifesight in Shopify. The approval screen lists each permission in plain words. Can't install apps on the store? Copy the approval link and send it to the store owner.
+4. Back in Lifesight, your store shows as connected.
 
-## Connecting Shopify
+Three years of orders and customers load in the background. After that, new and changed orders arrive every hour.
 
-1. Go to **Data > Integrations** and click **Add Integration**.
-2. Search for **Shopify** and click **Connect** on the tile.
-3. Enter or select the store you want to connect.
-4. Sign in to Shopify and review the permissions Lifesight requests.
-5. Approve the connection. Shopify returns you to Lifesight.
+_\[Image: Shopify approval screen. Screenshot needed once Shopify is live in PRD]_
 
-The first sync covers your order history and can take some time for larger stores. The status moves to **Healthy** once it is done.
+## Turn on the Lifesight Web Pixel for attribution
 
-<Callout icon="📘" theme="info">
-  ### Setting up a new workspace?
+The Lifesight Web Pixel records storefront and checkout visits so attribution can tie them to orders. It runs inside Shopify's own pixel framework, so you don't add any code to your theme. It never changes your revenue numbers.
 
-  The Onboarding Agent asks you to connect Shopify in its second step, **Onboard your conversion data**. Connecting from that card and connecting from Integrations do the same thing.
-</Callout>
+To turn it on, open your store's page in Lifesight and switch on the **Lifesight Web Pixel**. You can turn it off from the same place.
 
-## After connecting
+## Count revenue the way your business does
 
-Open **Data > Data Transformation**, find Shopify, and check the field mappings. Pay attention to which revenue field you use. Gross Sales, Net Sales and Total Sales answer different questions. Pick the one you want your model to explain, and use it the same way everywhere.
+One settings panel decides what your numbers mean across Lifesight. The defaults work on day one, so you only change what your business counts differently.
 
-Then open **Model Schema**. For most ecommerce brands, Shopify revenue is the **Primary KPI**. See [Build a schema for Marketing Mix Modelling](https://docs.lifesight.io/docs/schema-mmm) for a worked example.
+- **Revenue:** gross and net revenue from total or subtotal price, with deductions for shipping, taxes and refunds. New customer gross and net revenue are included.
+- **Location:** which address sets an order's location: store, shipping or billing.
+- **Products:** how products are grouped.
+- **Sales channels:** which channels count, such as your online store.
+- **Attribution:** which orders count for attribution, for example web orders only.
+- **Customer segments:** new or returning customers, and lifetime value bands.
+- **Exclusions:** which orders to leave out. Test and cancelled orders are left out by default.
 
-***
+**Defaults that keep net revenue accurate**
 
-## Troubleshooting
+- A fully refunded order counts as zero.
+- Refunded shipping is never taken off twice.
+- The panel won't accept deduction choices that would double count.
 
-**I can't approve the permissions**<br />Your Shopify user does not have app permissions. Ask the store owner to grant them, or to complete the connection for you.
+When you change a definition, Lifesight restates all three years of history. Nothing is fetched from Shopify again.
 
-**Revenue differs from Shopify Analytics**<br />Check four things: which revenue field is mapped (gross, net or total), how returns are counted, the store time zone, and the currency. Most gaps come from one of these, not from missing data.
+_\[Image: Shopify settings panel. Screenshot needed once Shopify is live in PRD]_
 
-**Recent days keep changing**<br />Returns, refunds and order edits update past orders. The last few days settle as those come in.
+## Use your Shopify numbers across Lifesight
 
-**The integration went to Reconnect**<br />This happens when the app is removed from the store or its permissions change. Open the integration and connect again.
+Orders, gross revenue, net revenue and new customer revenue appear as KPI fields on the **Model Schema** page. From there, they feed MMM, experiments, attribution, dashboards and Ask, so every team works from the same revenue.
 
-**Some sales are missing**<br />Check that every store is connected. Sales from other systems, such as retail stores or marketplaces, need their own source. Use [CSV Import](https://docs.lifesight.io/docs/csv-import) or [Google Sheets](https://docs.lifesight.io/docs/google-sheets) to bring them in.
+## Frequently Asked Questions
 
-***
+### How far back does Lifesight read my store?
 
-## FAQs
+Three years of orders and customers, counted from the date each order was processed. Older orders are not loaded.
 
-**Does Lifesight change anything in my store?**<br />No. Lifesight reads your order data. It does not edit orders, products or prices.
+### How fresh is the data?
 
-**Should my model use Shopify revenue or ad platform conversions?**<br />Shopify revenue, in most cases. Ad platforms each claim conversions on their own attribution windows, and those claims overlap. Shopify records each sale once, so it is the right number for a model to explain.
+New and changed orders arrive every hour. A refund, edit or cancellation updates the order's own day. Daily checks catch anything an hourly read missed, deleted orders included.
 
-**Can I connect more than one store?**<br />Yes. Connect each store separately. You can then keep them apart or combine them in Data Transformation.
+### What does Lifesight ask permission for, and does it change my store?
 
-**How do I include offline or marketplace sales?**<br />Bring them in as their own source with CSV Import or Google Sheets. [Set a fixed value for a source](https://docs.lifesight.io/docs/fixed-value-source) shows how to line up sources that are missing a field, such as country.
+Nine permissions, each explained before you approve. Eight read orders, orders older than 60 days, customers, products, store locations, markets, customer merges and storefront events. One adds the Lifesight Web Pixel. Lifesight never changes your orders, products or customers.
 
-**How often does the data refresh?**<br />Lifesight syncs Shopify automatically after the first connection. You can see the latest sync time on the integration in **Data > Integrations**.
+### Do we need to add code to our theme?
 
-***
+No. The Lifesight Web Pixel runs inside Shopify's own pixel framework. You turn it on or off from your store's page in Lifesight.
 
-## Next up
+### Can I connect more than one store?
 
-Connect your:
+Each workspace connects to one Shopify store.
 
-- [Meta Ads](https://docs.lifesight.io/docs/meta-ads)
-- [Google Ads](https://docs.lifesight.io/docs/google-ads)
-- [Google Sheets](https://docs.lifesight.io/docs/google-sheets)
+### I'm an agency. Can I connect a client's store?
+
+Yes. Start the connection in Lifesight, copy the approval link and send it to the store owner. Once they approve, the store shows as connected in your workspace.
+
+### Why doesn't my net revenue match Shopify's Net sales report?
+
+Shopify's Net sales report leaves tax out, while Lifesight's default net revenue keeps it in. To count revenue the same way, add taxes as a deduction in the revenue settings.
+
+### If I change how revenue is defined, do I need to reconnect?
+
+No. Lifesight restates all three years of history with your new definition. Nothing is fetched from Shopify again.
+
+### What happens to customers' personal data?
+
+Email addresses and phone numbers are hashed (turned into a code that can't be read back) before they are stored. Addresses and IP addresses are kept for location. Lifesight acts on Shopify's customer data and deletion requests.
+
+<br />
