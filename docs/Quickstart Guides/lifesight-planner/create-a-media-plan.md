@@ -54,15 +54,65 @@ If you opened Planner from a model, that model may already be selected and locke
 
 ### Step 2: Set the time periods that anchor your forecast
 
-In **Time Period**, choose two windows:
+Plan your budget for the exact dates that matter, such as one quarter, a holiday season or a fiscal year. Planner builds the forecast and the budget allocation for exactly that window, and compares it with a reference period of the same length.
 
-- **Planning period:** the current or future window you want to optimize spend for.
-- **Reference period:** a past window that provides the baseline allocation and outcome (how budget was spent and what it delivered). Planner compares your recommended plan against this baseline so you can see the expected change.
+_\[Image: CFP 1 - Plan Period picker.png. For the full step without the picker, use CFP 3 - Time Period step.png]_
 
-Choosing the right reference period makes your forecast more reliable:
+**Choose your plan period**
 
-- Use the **same period last year** when it reflects the seasonality and market conditions you expect in the planning period, for example planning a holiday quarter against last year's holiday quarter.
-- Use a **recent period** when your business has changed meaningfully since last year, such as after a pricing change, product launch, new market entry, or a major shift in channel mix.
+1. In the **Time Period** step, open **Plan Period**.
+2. Pick a preset (for example **3 Months (13 weeks)**), a quarter or a whole year. Or click a start day and an end day.
+3. Click **Apply**.
+
+You can plan any dates inside your model's forecast (the stretch of time the model can predict ahead). The forecast starts after the last date in your model's data and covers up to 52 weeks on a weekly model, 365 days on a daily model, or 12 months on a monthly model. Dates outside the forecast are grayed out.
+
+_\[Image: CFP 2 - Quarter shortcut.png]_
+
+**How Planner fits your dates to your model**
+
+Planner lines your dates up with your model's own periods. This keeps the plan, the forecast and the reference period the same length, so totals and weekly pacing agree.
+
+- **Weekly model:** a click selects the whole week. The picker shows which day your model's weeks start on.
+- **Monthly model:** a click selects the whole month.
+- **Daily model:** you pick exact days.
+
+The shortest plan is 4 weeks, 28 days or 1 month. On a weekly model, presets use whole weeks:
+
+| Preset    | Weeks in the plan |
+| --------- | ----------------- |
+| 1 month   | 4                 |
+| 2 months  | 9                 |
+| 3 months  | 13                |
+| 4 months  | 17                |
+| 6 months  | 26                |
+| 9 months  | 39                |
+| 12 months | 52                |
+
+On a merged model (one model built from several child models), the picker only offers dates that every child model's forecast covers.
+
+**Choose your reference period**
+
+The reference period is the stretch of past data Planner compares your plan against. It always matches your plan's length.
+
+- **Same period last year** (default): the same dates one year earlier. Use it for seasonal plans, such as comparing this year's holiday weeks with last year's.
+- **Previous Period:** the most recent periods in your data. Use it when recent performance is a better guide than last year.
+- **Custom:** pick your own start date.
+
+The line below the reference period confirms it covers the same length as your plan. If one year back falls before your model's data starts, Planner uses the most recent periods instead and shows a note.
+
+_\[Image: CFP 5 - Reference Period picker.png]_
+
+**Check the timeline before you continue**
+
+The timeline shows your reference period, where your model's data ends, your plan, and where the forecast ends. The forecast chart also marks the gap between the end of your data and the start of your plan.
+
+If your plan starts 6 or more months after your data ends, Planner suggests refreshing the model. A fresher model keeps the forecast closer to how your channels perform today.
+
+_\[Image: CFP 4 - Custom dates timeline.png]_
+
+**Change the dates on an existing plan**
+
+On the plan screen, use the **Plan Period:** row to pick new dates, then click **Run Simulation**. The first preview with new dates can take a few seconds.
 
 ![](https://files.readme.io/1fb4baa9861925d24a39bf4d69c5f65da003ab6b8d3d33dd62252b3ef5b81f4a-Screenshot_2026-09-21_at_1.00.53_PM.png)
 
@@ -150,6 +200,30 @@ If you open Planner from a model, that model can be preselected and locked. This
 ### How do I choose the right reference period?
 
 Use the same period last year when it reflects the seasonality and market conditions you expect in your planning period. Use a recent period when your business has changed meaningfully, for example after a pricing change, product launch, or shift in channel mix.
+
+### How far ahead can I plan?
+
+Up to the end of your model's forecast, counted from the last date in your model's data: 52 weeks on a weekly model, 365 days on a daily model and 12 months on a monthly model. The picker grays out dates outside the forecast.
+
+### Can I plan only one quarter or one season?
+
+Yes. Pick a quarter from the shortcuts, or click a start day and an end day, for example only November and December. The forecast and budget allocation cover exactly those dates.
+
+### Why did my dates change after I picked them?
+
+On a weekly model, Planner uses whole model weeks, so a click on any day selects that day's whole week. On a monthly model it selects the whole month. This keeps the plan, the forecast and the reference period the same length.
+
+### What reference period does a custom plan use?
+
+By default, the same dates one year earlier, with the same number of weeks, days or months as your plan. You can switch to **Previous Period** (your most recent data) or pick your own start date. If one year back is before your model's data starts, Planner uses the most recent periods and shows a note.
+
+### Can I plan more than 12 months ahead?
+
+No. The forecast covers 52 weeks, 365 days or 12 months after your model's data ends. To plan further out, refresh your model with newer data so the forecast moves forward.
+
+### Why can't I pick some dates on a merged model?
+
+A merged model can only plan dates that every child model's forecast covers. Dates outside that shared window are grayed out.
 
 ### What is a constraint preset?
 
