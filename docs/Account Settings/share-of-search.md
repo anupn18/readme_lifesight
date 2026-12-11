@@ -4,7 +4,7 @@ excerpt: >-
   See how much of your category's Google search demand goes to your brand
   compared with your competitors.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   title: Share of search
   keywords:
