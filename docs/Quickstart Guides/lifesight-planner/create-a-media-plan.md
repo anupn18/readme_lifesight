@@ -56,7 +56,9 @@ If you opened Planner from a model, that model may already be selected and locke
 
 Plan your budget for the exact dates that matter, such as one quarter, a holiday season or a fiscal year. Planner builds the forecast and the budget allocation for exactly that window, and compares it with a reference period of the same length.
 
-_\[Image: CFP 1 - Plan Period picker.png. For the full step without the picker, use CFP 3 - Time Period step.png]_
+![](https://files.readme.io/3ea6ce14663506b43b55534b133942dce9d4737c730af180b96d552eb847f5fa-CFP_1_-_Plan_Period_picker.png)
+
+<br />
 
 **Choose your plan period**
 
@@ -65,8 +67,6 @@ _\[Image: CFP 1 - Plan Period picker.png. For the full step without the picker, 
 3. Click **Apply**.
 
 You can plan any dates inside your model's forecast (the stretch of time the model can predict ahead). The forecast starts after the last date in your model's data and covers up to 52 weeks on a weekly model, 365 days on a daily model, or 12 months on a monthly model. Dates outside the forecast are grayed out.
-
-_\[Image: CFP 2 - Quarter shortcut.png]_
 
 **How Planner fits your dates to your model**
 
@@ -100,7 +100,9 @@ The reference period is the stretch of past data Planner compares your plan agai
 
 The line below the reference period confirms it covers the same length as your plan. If one year back falls before your model's data starts, Planner uses the most recent periods instead and shows a note.
 
-_\[Image: CFP 5 - Reference Period picker.png]_
+![](https://files.readme.io/0ddd2a3403dc035399dabe951fc869400fd40fe2e3adad93439092679a7f99e4-CFP_5_-_Reference_Period_picker.png)
+
+<br />
 
 **Check the timeline before you continue**
 
@@ -108,7 +110,9 @@ The timeline shows your reference period, where your model's data ends, your pla
 
 If your plan starts 6 or more months after your data ends, Planner suggests refreshing the model. A fresher model keeps the forecast closer to how your channels perform today.
 
-_\[Image: CFP 4 - Custom dates timeline.png]_
+![](https://files.readme.io/e6ffdfb373607a5ac0b8e478c00a3d49680a65ac10f602e47a7f0660945e5d5a-CFP_4_-_Custom_dates_timeline.png)
+
+<br />
 
 **Change the dates on an existing plan**
 
