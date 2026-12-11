@@ -12,8 +12,6 @@ Data readiness checks your marketing mix model's input data before it trains, so
 
 Data readiness is a step in **Create model**, between **Variables** and **Configuration**.
 
-_\[Image: Data readiness step with verdict, readiness score and channel table. Screenshot needed: use a model whose checks run all the way through]_
-
 ## Catch data problems before they cost a training run
 
 Data readiness runs 55 checks on your model's input data. They fall into three groups.
@@ -65,8 +63,6 @@ Each paid channel gets a row with four columns:
 
 Open **Details** on any channel to see every check that flagged it.
 
-_\[Image: channel table with Details open. Screenshot needed: use a model whose checks run all the way through]_
-
 **What the readiness score means**
 
 The score comes from six parts: spend variation, share of periods with spend, history, overlap with other channels, link to the outcome, and lift tests.
@@ -94,8 +90,6 @@ When a check blocks your model, you have three ways to fix it:
 Then click **Re-run checks**.
 
 If you uploaded a CSV, you need to fix blocking checks before you can continue. If you used a data model, Data readiness shows the result but does not stop you from moving on. We recommend fixing blocking checks either way, so your model trains on data it can trust.
-
-_\[Image: DA 1 - Blocked result.png]_
 
 ## Start Configuration from your own data
 
