@@ -10,8 +10,6 @@ metadata:
 ---
 Connect your Shopify store to Lifesight with one approval and measure on revenue counted the way your business counts it. Lifesight loads three years of orders and customers, then reads new and changed orders every hour. MMM, experiments, attribution, dashboards and Ask all work from the same numbers.
 
-_\[Image: Shopify in Data > Integrations. Screenshot needed once Shopify is live in PRD]_
-
 ## What Lifesight brings in from your store
 
 | Data                       | What you get                                                                                                                                 |
@@ -41,8 +39,6 @@ Deleted orders are removed when Shopify sends its delete notice, and daily check
 
 Three years of orders and customers load in the background. After that, new and changed orders arrive every hour.
 
-_\[Image: Shopify approval screen. Screenshot needed once Shopify is live in PRD]_
-
 ## Turn on the Lifesight Web Pixel for attribution
 
 The Lifesight Web Pixel records storefront and checkout visits so attribution can tie them to orders. It runs inside Shopify's own pixel framework, so you don't add any code to your theme. It never changes your revenue numbers.
@@ -68,8 +64,6 @@ One settings panel decides what your numbers mean across Lifesight. The defaults
 - The panel won't accept deduction choices that would double count.
 
 When you change a definition, Lifesight restates all three years of history. Nothing is fetched from Shopify again.
-
-_\[Image: Shopify settings panel. Screenshot needed once Shopify is live in PRD]_
 
 ## Use your Shopify numbers across Lifesight
 
@@ -112,5 +106,3 @@ No. Lifesight restates all three years of history with your new definition. Noth
 ### What happens to customers' personal data?
 
 Email addresses and phone numbers are hashed (turned into a code that can't be read back) before they are stored. Addresses and IP addresses are kept for location. Lifesight acts on Shopify's customer data and deletion requests.
-
-<br />
