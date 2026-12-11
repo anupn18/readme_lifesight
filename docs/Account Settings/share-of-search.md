@@ -10,8 +10,6 @@ metadata:
 ---
 Share of Search shows how much of your category's Google search demand goes to your brand compared with up to 10 competitors, so you can see whether you are gaining or losing ground before it shows up in sales. You explore it by asking questions in **Ask**.
 
-_\[Image: Share of Search answer in Ask]_
-
 ## Know your brand's slice of search demand
 
 Share of search is your brand's slice of all the Google searches for you and your competitors. If people search for you 2M times a year, and for you plus your competitors 10M times, your share of search is 20%.
@@ -27,8 +25,6 @@ Search is people choosing to look you up. That is why share of search is a widel
 
 Steps 1 and 2 happen once. After that, the data refreshes every month and you can ask questions any time.
 
-_\[Image: How Share of Search works, from keywords to Ask]_
-
 ## Set up your keywords
 
 1. Open **Config** in the left navigation, then the **Keywords** tab.
@@ -39,8 +35,6 @@ _\[Image: How Share of Search works, from keywords to Ask]_
 6. Click **Save**. The Lifesight team is notified automatically, sets up tracking for your market (country, plus region if needed) and loads the history.
 
 You can add up to 10 competitors, and 10 inclusion plus 10 exclusion keywords per brand. Saving needs permission to edit Config, which is usually a workspace admin.
-
-_\[Image: Keywords tab in Config with a brand and competitors]_
 
 ## See what data you get
 
@@ -79,8 +73,6 @@ There is no new screen to learn. Open **Ask** and ask in your own words. Here ar
 | Timing             | "When did a competitor's decline start?"                        |
 
 Follow-up questions work too, such as "only the English-language brands" or "just the last 6 months".
-
-_\[Image: Ask answering a share of search question]_
 
 ## Use share of search to guide your marketing
 
