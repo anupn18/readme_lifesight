@@ -6,11 +6,12 @@ excerpt: >-
 deprecated: false
 hidden: true
 metadata:
+  title: TikTok in Creatives
+  keywords:
+    - TikTok in Creatives
   robots: index
 ---
 Creatives now scores your TikTok ads the same way as your Meta and Google ads, so you can judge all three channels on one yardstick and move budget to the creative that drives incremental revenue.
-
-_\[Image: Creatives with TikTok selected in the channel picker]_
 
 ## Find TikTok in Creatives
 
@@ -30,8 +31,6 @@ The **Intelligence** tab covers the last 90 days.
 - **Signals:** one-click filters for winners, losers, fatiguing and new ads.
 - **Verdicts:** Scale, Refresh, Pause or Maintain, each with a one-line reason.
 
-_\[Image: Intelligence tab with TikTok ads, Creative Strength and verdicts]_
-
 ## Compare TikTok on incremental return
 
 The **Incrementality** tab shows what your TikTok ads add to revenue, not what TikTok reports.
@@ -39,8 +38,6 @@ The **Incrementality** tab shows what your TikTok ads add to revenue, not what T
 - A grid of TikTok tactic (the way an ad is used to reach people, such as prospecting or retargeting) by format (image or video), scored by the model's marginal incremental ROAS (miROAS: the incremental return from the next dollar you spend) instead of TikTok's own reported numbers.
 - Each cell is marked synergy, neutral, drag or cannibal. Click a cell to see the ads behind it.
 - TikTok rows sit beside Meta and Google rows, so you can compare channels on incremental return.
-
-_\[Image: Incrementality tab with TikTok rows beside Meta and Google]_
 
 ## Before you start
 
