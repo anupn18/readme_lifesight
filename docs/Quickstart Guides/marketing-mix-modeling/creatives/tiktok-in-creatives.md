@@ -4,7 +4,7 @@ excerpt: >-
   Score your TikTok ads the same way as Meta and Google, and see which ones add
   incremental revenue.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   title: TikTok in Creatives
   keywords:
