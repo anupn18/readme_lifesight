@@ -107,8 +107,6 @@ For the modeling window, you can also pick another option: after warm-up, after 
 
 Every value set this way shows the marker **From data checks**. You can change any of them. Once you edit a value, it is yours, and re-running the checks never overwrites it.
 
-_\[Image: Configuration step with values marked From data checks. Screenshot needed: use a model whose checks run all the way through]_
-
 On **Review & Submit**, the **Data readiness** row sums up the checks before you submit your model.
 
 ## Put test budget where your data falls short
