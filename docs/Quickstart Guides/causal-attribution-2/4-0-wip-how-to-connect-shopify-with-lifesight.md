@@ -6,6 +6,9 @@ excerpt: >-
 deprecated: false
 hidden: true
 metadata:
+  title: Shopify
+  keywords:
+    - Shopify
   robots: noindex
 ---
 Connect your Shopify store to Lifesight with one approval and measure on revenue counted the way your business counts it. Lifesight loads three years of orders and customers, then reads new and changed orders every hour. MMM, experiments, attribution, dashboards and Ask all work from the same numbers.
