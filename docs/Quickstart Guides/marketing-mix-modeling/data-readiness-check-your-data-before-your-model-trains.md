@@ -6,6 +6,7 @@ excerpt: >-
 deprecated: false
 hidden: true
 metadata:
+  title: 'Data readiness: Check your data before your model trains'
   robots: index
 ---
 Data readiness checks your marketing mix model's input data before it trains, so you find problems in minutes instead of after a failed run. It shows what blocks your model, how well your data can measure each paid channel, and sets your model's starting configuration from what it finds.
