@@ -6,6 +6,9 @@ excerpt: >-
 deprecated: false
 hidden: true
 metadata:
+  title: Share of search
+  keywords:
+    - Share of search
   robots: index
 ---
 Share of Search shows how much of your category's Google search demand goes to your brand compared with up to 10 competitors, so you can see whether you are gaining or losing ground before it shows up in sales. You explore it by asking questions in **Ask**.
