@@ -67,7 +67,7 @@ From top to bottom, a live dashboard has:
 - **Controls.** The choices this dashboard offers, such as **From** and **To** dates, a model, or the channels to include. The line on the right says which dates the figures cover and when the data runs to.
 - **Tiles.** Figures, charts and tables, grouped into sections. Select **⋯** on a tile and then **Ask Lifesight why** to have its figures explained.
 
-A dashboard built from the CMO template also shows **What needs you**, the cards from your Cockpit that are waiting on you, and ends with **Data behind this page**, the sources it reads. The sections of each template are listed in [Templates](doc:4-0-wip-artifact-templates#choose-a-template).
+A dashboard built from the CMO template also shows **What needs you**, the cards from your Cockpit that are waiting on you, and ends with **Data behind this page**, the sources it reads. The sections of each template are listed in [Templates](https://docs.lifesight.io/docs/artifact-templates).
 
 ### Choose the dates
 
