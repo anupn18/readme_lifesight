@@ -28,10 +28,10 @@ A **live artifact** is a dashboard that reads your workspace data every time som
 
 There are two ways:
 
-| Way               | Use it when                                                     | How                                                                                                                              |
-| ----------------- | --------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| From a template   | You want a proven layout: the CMO, CFO or Creatives dashboard.  | In the template gallery, select **Use template** on a live template. See [Templates](doc:4-0-wip-artifact-templates).           |
-| By describing it  | You want your own mix of figures, charts and tables.            | On the **Artifacts** page, ask for it, for example "Create a live dashboard of spend, incremental revenue and iROAS by channel". |
+| Way              | Use it when                                                    | How                                                                                                                              |
+| ---------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| From a template  | You want a proven layout: the CMO, CFO or Creatives dashboard. | In the template gallery, select **Use template** on a live template. See Templates.                                              |
+| By describing it | You want your own mix of figures, charts and tables.           | On the **Artifacts** page, ask for it, for example "Create a live dashboard of spend, incremental revenue and iROAS by channel". |
 
 Either way, Lifesight reads your data for each tile and opens the dashboard as a draft.
 
@@ -79,15 +79,15 @@ The tiles read your data again for the new dates. The dates are kept in the page
 
 ### Use the toolbar
 
-| Control                        | What it does                                                                                                        |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
-| **Updated …**                  | When the figures were last read.                                                                                     |
-| **Refresh now**                | Reads your data again. Your layout stays as it is.                                                                   |
-| **Data behind each tile**      | Shows, under each tile, where its figures come from and when they were read. Select **Sources** to see every read and every calculation on the page. Press **Esc** to hide it again. |
-| **Recheck access and data**    | Checks again what you can see and which sources are available, then redraws the dashboard.                           |
-| **Share**                      | Invites people or shares with the workspace. See [Share a dashboard](#share-a-dashboard).                            |
-| **Pin**                        | **Pin for me** or **Pin for workspace**, to keep the dashboard in the sidebar.                                       |
-| **⋯** (More actions)           | **Delete dashboard**.                                                                                                |
+| Control                     | What it does                                                                                                                                                                         |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Updated …**               | When the figures were last read.                                                                                                                                                     |
+| **Refresh now**             | Reads your data again. Your layout stays as it is.                                                                                                                                   |
+| **Data behind each tile**   | Shows, under each tile, where its figures come from and when they were read. Select **Sources** to see every read and every calculation on the page. Press **Esc** to hide it again. |
+| **Recheck access and data** | Checks again what you can see and which sources are available, then redraws the dashboard.                                                                                           |
+| **Share**                   | Invites people or shares with the workspace. See Share a dashboard.                                                                                                                  |
+| **Pin**                     | **Pin for me** or **Pin for workspace**, to keep the dashboard in the sidebar.                                                                                                       |
+| **⋯** (More actions)        | **Delete dashboard**.                                                                                                                                                                |
 
 ***
 
@@ -116,7 +116,7 @@ Select **Share** in the dashboard's toolbar.
 - **Invite people:** type an email address, choose **Can view** or **Can edit**, and select **Send invite**. **Quick add** suggests teammates.
 - **Share with the whole workspace:** select **+** beside **Share with workspace**.
 
-A live dashboard is shared with people in your workspace, so everyone who opens it sees the figures their own access allows. Live dashboards have no public link; to send figures outside your workspace, ask Lifesight for a PDF report or a deck. See [Artifacts](doc:4-0-wip-artifacts#share-an-artifact-with-the-right-people).
+A live dashboard is shared with people in your workspace, so everyone who opens it sees the figures their own access allows. Live dashboards have no public link; to send figures outside your workspace, ask Lifesight for a PDF report or a deck. See [Artifacts](https://docs.lifesight.io/docs/artifacts).
 
 ![The Share this artifact dialog for a live dashboard, with invitations and Share with workspace](https://files.readme.io/eb1af4deabec1eb01346d5af3fe9779aa1f63615b0b515f1300c0b1717ab68cf-16-live-share.png)
 
@@ -169,7 +169,7 @@ That tile's figures don't change with those controls. The other tiles on the pag
 
 ### Why do some dashboards show a step to take instead of figures?
 
-Dashboards built from templates draw more as your workspace grows. A tile that needs a step first, such as a promoted model or a saved plan, says which step it's waiting on. See [Templates](doc:4-0-wip-artifact-templates#what-each-template-needs).
+Dashboards built from templates draw more as your workspace grows. A tile that needs a step first, such as a promoted model or a saved plan, says which step it's waiting on. See Templates.
 
 ### Can I share a live dashboard outside my workspace?
 
@@ -181,7 +181,7 @@ Only its owner.
 
 ### Can I use my brand's colors and logo?
 
-Yes. Every live dashboard in the workspace uses the brand kit a Workspace Admin sets up in **Settings > Brand Kit**. See [Brand Kit](doc:4-0-wip-brand-kit).
+Yes. Every live dashboard in the workspace uses the brand kit a Workspace Admin sets up in **Settings > Brand Kit**. See Brand Kit.
 
 ### Why does my workspace say dashboards aren't turned on?
 
