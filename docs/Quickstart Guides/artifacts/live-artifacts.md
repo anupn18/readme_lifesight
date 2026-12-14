@@ -16,7 +16,7 @@ metadata:
     - Live dashboards
     - CMO Dashboard
     - CFO Dashboard
-  robots: noindex
+  robots: index
 ---
 A **live artifact** is a dashboard that reads your workspace data every time someone opens it. Share it once, and everyone who opens it later sees the latest figures, without anyone rebuilding a report. Live dashboards carry the **Live** tag in your library.
 
