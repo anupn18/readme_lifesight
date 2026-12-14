@@ -189,8 +189,8 @@ Live dashboards are turned on per workspace. A Workspace Admin can ask Lifesight
 
 ## Related pages
 
-<Cards columns={2}>
-  <Card title="Artifacts" href="https://docs.lifesight.io/docs/4-0-wip-artifacts" icon="🗂️">
+<Cards columns="2">
+  <Card title="Artifacts" href="https://docs.lifesight.io/docs/artifacts" icon="🗂️">
     The library, folders, uploads and sharing.
   </Card>
 
