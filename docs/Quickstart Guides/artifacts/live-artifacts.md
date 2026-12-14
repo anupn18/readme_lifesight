@@ -190,14 +190,6 @@ Live dashboards are turned on per workspace. A Workspace Admin can ask Lifesight
 ## Related pages
 
 <Cards columns="2">
-  <Card title="Artifacts" href="https://docs.lifesight.io/docs/artifacts" icon="🗂️">
-    The library, folders, uploads and sharing.
-  </Card>
-
-  <Card title="Templates" href="https://docs.lifesight.io/docs/4-0-wip-artifact-templates" icon="🧩">
-    Start a dashboard from the CMO, CFO or Creatives template.
-  </Card>
-
   <Card title="Brand Kit" href="https://docs.lifesight.io/docs/4-0-wip-brand-kit" icon="🎨">
     Your logo, colors and fonts on every dashboard.
   </Card>
