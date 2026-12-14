@@ -62,7 +62,7 @@ The dashboard joins your library, and **Share** and **Pin** appear in its toolba
 
 From top to bottom, a live dashboard has:
 
-- **Your brand and the title.** Your workspace's logo and brand name sit beside the dashboard's title. See [Brand Kit](doc:4-0-wip-brand-kit).
+- **Your brand and the title.** Your workspace's logo and brand name sit beside the dashboard's title. See [Brand Kit](https://docs.lifesight.io/docs/brand-kit).
 - **A summary.** One or two sentences with the headline figures. Select **Ask why** to have Lifesight explain them.
 - **Controls.** The choices this dashboard offers, such as **From** and **To** dates, a model, or the channels to include. The line on the right says which dates the figures cover and when the data runs to.
 - **Tiles.** Figures, charts and tables, grouped into sections. Select **⋯** on a tile and then **Ask Lifesight why** to have its figures explained.
