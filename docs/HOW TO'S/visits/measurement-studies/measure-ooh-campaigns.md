@@ -28,50 +28,40 @@ You will require the following information:
 
 ## ​Step 1 - Campaign Name and Flight
 
-![](../images/54bf69f390ba11617ae01ee5c0a688e3.png)
+![](https://files.readme.io/4322f90e8cd34fb6c4d3727fed1bc7dd7a9af2967f0477f104b0c7632922b4e1-image.png)
 
 In Step 1, please complete the following:
 
-1. Campaign Name: Enter a meaningful name to represent your campaign (i.e. Summer Campaign, New Year Promo, Holiday Campaign, etc.)<br />​
-2. Campaign Flight: You can set campaign flight dates by selecting the campaign start and end dates accordingly.<br />​
-3. Attribution Flight: Set the attribution start and end date if you want to manually set the attribution window. If you don’t wish to set the attribution date manually, the system will automatically set the attribution window.<br />​
+1. Campaign Name: Enter a meaningful name to represent your campaign (i.e. Summer Campaign, New Year Promo, Holiday Campaign, etc.)​
+2. Campaign Flight: You can set campaign flight dates by selecting the campaign start and end dates accordingly.
+3. Attribution Flight: Set the attribution start and end date if you want to manually set the attribution window. If you don’t wish to set the attribution date manually, the system will automatically set the attribution window.​
 
 Override Checkbox: If you need to override the default attribution period, you can check the Override checkbox to set your own attribution start and end date.
 
 ## Step 2 - Select OOH Media Partner, Partner Budget & Screens ​
 
-![](https://files.readme.io/4f1cbf80b9d2cf4ed33392b4dd71e1e4a319fa1df897efbb57bdb04d0d75af1f-image.png)
-
-<br />
-
-![](../images/cf66a6d749d3eb22db1e83169d28edda.png)
-
-1. Select Media Partners : Choose Out of Home as a Media partner if you are measuring footfalls from Static OOH billboards.<br />​
-2. Partner Budget: Mention partner wise planned budget. Mentioning exact budgets would help in determining correct partner wise Cost per Visit (CPV).<br />​
+1. Select Media Partners : Choose Out of Home as a Media partner if you are measuring footfalls from Static OOH billboards
+2. Partner Budget: Mention partner wise planned budget. Mentioning exact budgets would help in determining correct partner wise Cost per Visit (CPV).
 3. Select screen: During the creation of measurements for Out-of-Home (OOH) advertising, select or add all the screens that need to be measured.
 
 ​Partner Impressions: Based on the booked OOH activity please add estimated impressions/contacts as per the media plan. For OOH impressions means estimated contacts with OOH campaign billboards.
 
+![](https://files.readme.io/f80d5f34117b6ed49cbe2fed95c8c7256c15fa5356fccf303aa3117457aafa8b-image.png)
+
 ## ​Step 3 - Select Places ​
-
-![](https://files.readme.io/7a6d6f05e8e895bb2846c0a41d16f680f058f07f9c8c06076219d22cb4935570-image.png)
-
-![](../images/24f2f1e7d2bdf634007af21b91307eb5.png)
 
 1. In Step 3, you have to select the places you want to track for your attribution places (also known as conversion places). This will be the locations you want to attribute your ad views/clicks/engagements to. To add places, you will need to search places either by Brands (i.e. Starbucks, KFC, McDonald's, etc.) OR Categories (i.e. Fast Food, Restaurant, Cinemas, etc) with further filtration available by ‘States’ and ‘Cities’. By default, the search will be limited to the country you operate in.
 2. Search Result: After you click Search, a list of locations will be displayed. In the example above, a search for Adidas in the state of Karnataka with city as Bangalore was done and there were 16 places found.
 3. Select Places : You can select multiple locations manually by clicking the checkbox from the list of available places. You can also 'Select All' to do so.
 4. 'Remove All' can be used to remove specific checked locations using the button above the list.
 
+![](https://files.readme.io/d22bb543f8e94dee587f68fe560e85e2eb0b8d2d9844e1e993e3acc9476f3347-image.png)
+
 Step 4 - Select Competitors
 
-<br />
+In Step 4, you can select upto three competitor brands to measure your campaign against. The system will automatically pick up the competitor store closest to your attributed brand store.
 
 ![](https://files.readme.io/c73d4bfd68d5a03c5ab934aaf2ba669ce4eb23b6497a9ce427d6aefe0e4fd785-image.png)
-
-![](../images/29ce6b58fdae9d1d114d866bd553d6af.png)
-
-In Step 4, you can select upto three competitor brands to measure your campaign against. The system will automatically pick up the competitor store closest to your attributed brand store.
 
 ​Note: This screen is available for check only if adding of attribution places is done by 'brands' search. This feature is not available if places are added by ‘category’ search. Adding competitors will help you evaluate the performance of your own brand against them. This step is optional and you can simply skip it if you don’t wish to add competitors.
 
