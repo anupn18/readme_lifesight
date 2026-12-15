@@ -4,7 +4,7 @@ excerpt: >-
   Find what blocks your model, see which channels your data can measure, and
   start Configuration from your own data.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   title: 'Data readiness: Check your data before your model trains'
   robots: index
