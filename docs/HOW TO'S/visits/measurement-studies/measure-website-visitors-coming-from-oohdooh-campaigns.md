@@ -31,16 +31,10 @@ The Ad Measurement wizard involves 4 Steps.
 
 Please complete the following:
 
-Campaign Name: Enter a meaningful name to represent your campaign (i.e. Summer Campaign, New Year Promo, Holiday Campaign, etc.)
-​
-
-Campaign Flight: You can set campaign flight dates by selecting the campaign start and end dates accordingly.
-​
-
-Attribution Flight: Set the attribution start and end date if you want to manually set the attribution window. If you don’t wish to set the attribution date manually, the system will automatically set the attribution window.
-​
-
-Override Checkbox: If you need to override the default attribution period, you can check the Override checkbox to set your own attribution start and end date.
+- Campaign Name: Enter a meaningful name to represent your campaign (i.e. Summer Campaign, New Year Promo, Holiday Campaign, etc.)
+- Campaign Flight: You can set campaign flight dates by selecting the campaign start and end dates accordingly.
+- Attribution Flight: Set the attribution start and end date if you want to manually set the attribution window. If you don’t wish to set the attribution date manually, the system will automatically set the attribution window.
+- Override Checkbox: If you need to override the default attribution period, you can check the Override checkbox to set your own attribution start and end date.
 
 If the selected campaign measurement type is OOH
 Step 2(a) - Select OOH Media Partner, Partner Budget & Screens
