@@ -30,7 +30,7 @@ You will require the following information:
 
 ​Step 1 - Campaign Name and Flight
 
-![](https://files.readme.io/d5c2a278a0bc8cf1d4842171d6a1872ce538be3dbef46361a2b1c39b22a7464a-image.png)
+![](https://files.readme.io/d7d8e64133012cd0a47f148813c0f3830c6519f5f12663507bf5407ac55d18d8-image.png)
 
 In Step 1, please complete the following:
 
