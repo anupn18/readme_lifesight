@@ -266,22 +266,4 @@ No. Deleting a folder only removes the folder. Its artifacts move to **Unfiled**
 
 No. Folders are one level deep, and each artifact sits in one folder at most.
 
-## Related pages
-
-<Cards columns={2}>
-  <Card title="Live Artifacts" href="https://docs.lifesight.io/docs/4-0-wip-live-artifacts" icon="📊">
-    Dashboards that read your workspace data every time they open.
-  </Card>
-
-  <Card title="Templates" href="https://docs.lifesight.io/docs/4-0-wip-artifact-templates" icon="🧩">
-    Ready-made dashboards, reports and decks to start from.
-  </Card>
-
-  <Card title="Brand Kit" href="https://docs.lifesight.io/docs/4-0-wip-brand-kit" icon="🎨">
-    Your logo, colors and fonts on every dashboard.
-  </Card>
-
-  <Card title="Permission Matrix" href="https://docs.lifesight.io/docs/permission-matrix" icon="🔐">
-    What each role can open and change.
-  </Card>
-</Cards>
+<br />
