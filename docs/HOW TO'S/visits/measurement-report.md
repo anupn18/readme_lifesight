@@ -9,9 +9,7 @@ This resource provides clear definitions and explanations for key marketing metr
 
 ## 1: Overview
 
-![](https://files.readme.io/63a2a59174318603204798b17e2a69109d3b28eb8fd30fbfa4e6344a7ada7466-image.png)
-
-<br />
+![](https://files.readme.io/209b9d8241c21bafab66cc7e215f103a352efc0ffdfeaa6d3872161a5438b996-image.png)
 
 ### Key Metrics
 
@@ -141,77 +139,65 @@ Visit Lift provides insights into the direct impact of your ad campaign. A posit
 
 ## 2. Campaign Breakdown
 
-![](https://files.readme.io/ecf1cf80114eca38922681a3cf087e0c0ad699f09fe67cd109510e603c57318b-image.png)
+### Platform Breakdown
 
-<br />
+Platform Breakdown provides insights into the performance of your campaign across various ad channels and DSPs (Demand Side Platforms), such as DV 360, Facebook, TTD, and Yahoo. This data helps in evaluating the effectiveness of different channels.
 
-### Partner Breakdown
+By analyzing the performance of each platform, you can allocate your budget more efficiently, focusing on channels that deliver the best results.
 
-Partner Breakdown provides insights into the performance of your campaign across various ad channels and DSPs (Demand Side Platforms), such as DV 360, Facebook, TTD, and Yahoo. This data helps in evaluating the effectiveness of different channels.
-
-By analyzing the performance of each partner, you can allocate your budget more efficiently, focusing on channels that deliver the best results.
+![](https://files.readme.io/69d61570716f231f8dc80787451d60b43b2b17d2d59bff461d62f525e8406841-image.png)
 
 ***
 
-### Partner Index
+### Platform Index
 
-Partner Index measures the impact of each advertising channel within a campaign. It's used to identify the effectiveness of various channels in driving visits or conversions.
+Platform Index measures the impact of each advertising channel within a campaign. It's used to identify the effectiveness of various channels in driving visits or conversions.
 
-A high partner index for a particular channel indicates that it's driving a significant portion of your campaign's success. Use this data to optimize channel selection and budget distribution.
+A high platform index for a particular channel indicates that it’s driving a significant portion of your campaign’s success. Use this data to optimize channel selection and budget distribution.
 
-### Platform Breakdown
+### Inventory Breakdown
 
-![](https://files.readme.io/e6ca7bfdd9bbb0f4b49fd5f531bb548f807c06fe9bbdf46504091c9c1e7ecec3-image.png)
+Inventory Breakdown categorizes performance metrics based on the inventories where ads were served, such as Mobile App, Mobile Web, or Desktop. This helps in optimizing your inventory-specific strategies.
 
-<br />
+Understanding which inventory perform best allows you to tailor your campaign for each environment, ensuring maximum effectiveness and user engagement.
 
-Platform Breakdown categorizes performance metrics based on the platforms where ads were served, such as Mobile App, Mobile Web, or Desktop. This helps in optimizing your platform-specific strategies.
-
-Understanding which platforms perform best allows you to tailor your campaign for each environment, ensuring maximum effectiveness and user engagement.
+![](https://files.readme.io/5425af7b966ecf8b90ed3dd980561a59607b11794f7ae4e1439d66bb5bb8b384-image.png)
 
 ***
 
 ### Creative Breakdown
 
-![](https://files.readme.io/d9b398e387345efc6458680aa688137cf2f035fc5de05b982a0c71db67e1543f-image.png)
-
-<br />
-
 Creative Breakdown offers insights into the performance of different ad creatives used in the campaign. By analyzing which creatives drive the best results, you can refine your creative strategy.
 
 Identifying high-performing creatives allows you to focus on what works, improving overall campaign effectiveness. Rotate out low-performing creatives to maintain audience interest.
 
+![](https://files.readme.io/075ba76466d73b3d57bd5d34a26c14f92950b705db2125d51bd68841c7287af4-image.png)
+
 ### Publisher Name
-
-![](https://files.readme.io/7c1a76a5fe386695eb737f5f13119026a8964d50e3cc5b0d844ae8ce25f0134a-image.png)
-
-<br />
 
 Publisher Name provides a breakdown of performance by the publisher, offering insights into which publishers are driving the best results for your campaign.
 
 Publisher performance analysis helps in optimizing ad placements, ensuring your ads appear on sites that deliver the best audience engagement and conversions.
 
+![](https://files.readme.io/bc7b6e232265130b793d4496b498398f7c4ebf0738962548241447ab61175c29-image.png)
+
 ### Device Type
-
-![](https://files.readme.io/627fd983e79def219fa71df72bce6957a66497bee02a3ac9e7d89a7a3a2bd950-image.png)
-
-<br />
 
 Device Type categorizes performance metrics based on the type of device targeted, such as phones, tablets, or PCs. Understanding device-specific performance helps in tailoring campaigns to the most effective devices.
 
 By focusing on the devices that yield the highest engagement, you can enhance user experience and increase the effectiveness of your campaign.
 
+![](https://files.readme.io/c976e7cc71106d53933605c574fc848d6d49eba1eba855c31b6788799ba9458e-image.png)
+
 ### Custom Value
-
-![](https://files.readme.io/260aa674587eadbd83c73e02aca187d05d7d74f6d82ca892a6d1c2a3dec2ae5c-image.png)
-
-<br />
 
 Custom Value allows you to segment performance based on specific criteria such as ad groups, strategies, creative themes, or any other custom criteria. This enables deeper insights into campaign performance.
 
 Using custom values, you can identify which segments of your campaign are most effective, allowing for more precise optimization efforts.
 
 Let's use a real-world example involving a clothing retailer running an online ad campaign to illustrate Custom Value (CV) with multiple custom values.
+
+![](https://files.readme.io/0e9ef8e848099db1b62a132848b4ce1129e8004f1fd1eb4ccb03434318928f90-image.png)
 
 **Scenario:**
 
@@ -278,71 +264,45 @@ By using Custom Values, Brand MNO can fine-tune their advertising strategy to ma
 
 You have three filtering options to choose from in order to customize a report for your business based on partners, custom values and impressions.
 
-![](https://files.readme.io/9fa4171f23a368cd9491d6a41a499c65d7b1c10316a3698c677cf811fdae313d-image.png)
-
-<br />
+![](https://files.readme.io/40cf4b0c9a5c29a36c2efe00c0978f7ec779db81ebbad14f72f9c17e93e31e0e-image.png)
 
 ### Impressions, Clicks & Conversion Rate:
 
 Identifies what percentage of Impressions/Clicks got converted as exposed visits at the attributed stores.
 
-![](https://files.readme.io/9645132780fe48975e23958603e1e127a0b25ce25c0aced93ae54e7a04f41b9f-image.png)
-
-<br />
+![](https://files.readme.io/415454efa2a5ed92eae13071f705f759a10df9bd29aecb26f517906b13f11517-image.png)
 
 ### Average of Week:
 
 The total visits by day of the week reveals when the store is most visited during a typical week. You can now see in the graph with the number of incremental visits each day throughout the week.
 
+![](https://files.readme.io/531f2a6e10f9dba333b962458f3838feb1252d4f3cca393e96d599bc21efc499-image.png)
+
 ### Average of Day:
 
 The total visits by hour reveals when the store is most visited during a typical day. You can now see in the graph with the number of incremental visits throughout the day.
 
-<br />
+![](https://files.readme.io/e79d553038d4385ab95130bf009d54870d6817f378967d867c1737e2117a444b-image.png)
 
-### Engagement Pattern:
+### Exposure Pattern:
 
-This metric displays the specific days and times when users view or engage with an ad.
+This metric displays the specific days and times when users view or are exposed to an ad.
 
-![](https://files.readme.io/5b7af50a50bbed11cbf3d414ba9d7a3cbe708743b97baa726fe407ca268f640b-image.png)
-
-<br />
+![](https://files.readme.io/1a7b490e5372b5f1f5a83733591d4ad2d78dbe28c56991ebc0404b370c3265e6-image.png)
 
 ### Visit & Ad Frequency Analysis:
 
 The distribution of exposed visit against the frequency of engagement.
 
-## 3: Audience Insights
-
-### Gender
-
-Gender analysis shows the distribution of visitors by gender, providing insights into which gender segments are most responsive to the campaign.
-
-Understanding gender-specific responses can help tailor future campaigns, ensuring your messaging resonates with the intended audience.
-
-### Age Groups
-
-Age Group analysis reveals the distribution of visitors by age, offering insights into which age segments are most engaged with your campaign.
-
-This data helps you refine your targeting, focusing on the age groups that are most likely to convert.
-
-### Devices
-
-Device analysis dives into the operating systems and devices used by visitors, helping you focus your testing and optimization efforts on the devices your audience actually uses.
-
-Optimizing for the most popular devices ensures a seamless user experience, potentially increasing engagement and conversion rates.
-
-### Carriers
-
-Carrier analysis provides a breakdown of delivery and performance by carrier network. This data helps in optimizing campaigns for the most effective carriers.
-
-If certain carriers consistently underperform, you may choose to exclude them from future campaigns or investigate potential issues related to network performance.
+![](https://files.readme.io/5285063fec3e06683a1311cfafbaf2221f7070ad34e4efcaed40d494b7a10bcd-image.png)
 
 ### Conversion Pattern
 
 The Conversion Pattern metric shows the specific times and days when users see an advertisement and then go on to visit a physical store. By analyzing this data, you can determine the most effective times to display ads in order to increase the likelihood of driving in-store footfall.
 
 In other words, this metric tracks the correlation between when an ad is shown and when a customer makes a visit to a store. Understanding these patterns helps businesses optimize their advertising schedules to maximize the chances of converting ad viewers into store visitors.
+
+![](https://files.readme.io/7db3307b2f7c3da429a5f85f9c9353d10964330fc6bf5af3a0feb4d824b66ac7-image.png)
 
 Examples here showing how the conversion pattern can help you optimize your ads
 
@@ -392,38 +352,9 @@ Visitation Pattern tracks the time and day when exposed users actually visit the
 
 By analyzing visitation patterns, you can optimize your store's operations, aligning staffing and resources with peak customer traffic to maximize efficiency and enhance the shopping experience.
 
-### App Categories & Names
+![](https://files.readme.io/e46afb4a985c9307cc88891af34f8927d553655d72ff68bbd26c1f2c9b4de24b-image.png)
 
-App Categories and Names show the top categories and specific apps used by exposed visitors during the attribution flight. This data offers a deeper understanding of digital behaviors and preferences.
-
-1. Analyzing app categories and names provides insights into our visitors' interests, enabling more precise audience segmentation and targeted marketing strategies.
-
-2. Understanding the apps your audience uses allows you to optimize in-app advertising strategies and improve targeting accuracy.
-
-### App Names
-
-This chart shows the top apps used by the exposed visitors during the attribution flight. The installed most popular app is indexed to 100 and the popularity of other apps are compared against it.
-(Based on google's app name taxonomy)
-
-### Interests & Intents
-
-Interests and Intents provide insights into the online content consumed and shopping intentions of exposed visitors. This data allows for more personalized marketing efforts.
-
-Leverage this data to create highly targeted campaigns that resonate with users based on their specific interests and purchase intentions.
-
-### Events
-
-Event segmentation tracks user interest in specific global events and lifestyle choices, helping you target users with high relevance based on current trends.
-
-Targeting based on event interests can increase campaign relevance and engagement, particularly during major events or holidays.
-
-### Online Brands
-
-Online Brands analysis reveals user interest in global brands based on their online behavior, helping you understand brand affinity and target users more effectively.
-
-Use this data to align your brand messaging with the interests of your audience, enhancing brand relevance and campaign effectiveness.
-
-## 4: Places
+## 3: Places
 
 ### Place analysis
 
@@ -431,11 +362,15 @@ Place analysis tracks the total number of visits measured at individual store lo
 
 Analyzing visits by location can help identify high-performing stores and areas that may need additional marketing support.
 
+![](https://files.readme.io/a3ed2e0c1d69f50eeea9838b7359542dddce093e1df4601c48b03ccdc7de6150-image.png)
+
 ### Distance from Home/Work
 
 Distance from Home and Distance from Work metrics indicate how far users travel from their home or workplace to visit your store. This data provides insights into your geographic reach and customer distribution & reach
 
 Understanding how far customers travel can inform decisions about store locations, proximity marketing efforts, and customer engagement strategies.
+
+![](https://files.readme.io/9b48b69d99b127310dda2a1fbcabac493e65f91e51287c8c7e2799415ff3a7cd-image.png)
 
 ### Dwell Time
 
@@ -443,17 +378,23 @@ Dwell Time measures the amount of time an exposed user spends in your store duri
 
 Longer dwell times typically indicate higher engagement levels. Use this data to enhance in-store experiences and improve customer satisfaction.
 
+![](https://files.readme.io/04b86ba5f55d22834f3385ebd0ffe3c393dce465e09d3423d29ff59191abffc0-image.png)
+
 ### Brand and Category Segments
 
 Brand and Category Segments show the other brands or types of locations visited by exposed users. This data helps you understand cross-brand behaviors and shopping preferences.
 
 By analyzing cross-brand behaviors, you can identify potential partnerships or adjust your competitive strategy to better meet customer needs.
 
+![](https://files.readme.io/973a47e8b25b496f9c28c35b3d3814202ebd1daa80e7b46bc6d7ccc26f4ade46-image.png)
+
 ### Lead Time Conversion
 
 Lead Time Conversion measures the time between ad exposure and a visit to the store. This metric is crucial for evaluating how quickly your ads influence consumer behavior.
 
 Shorter lead times suggest that your ads are highly persuasive. If lead times are longer, consider strategies to increase the urgency of your calls-to-action.
+
+![](https://files.readme.io/8c472e2c0b8d5dbd0359b9a79a2835cbe3c7182a37b22d32b9b1ec21f9108ebe-image.png)
 
 ### Competition Footfall Analysis
 
@@ -475,6 +416,8 @@ This data helps you understand your audience's behavior relative to competitors,
 Geo Behavioral Personas provide insights into the offline visitation patterns of users. This metric helps you understand movement patterns and preferences.
 
 Leverage geo-behavioral data to enhance targeting precision and create more personalized marketing strategies that resonate with your audience.
+
+![](https://files.readme.io/8590d14e71c2ce7765ff7560abfe0dead7da6ce28e1ad81d6e54a35213314430-image.png)
 
 ### Visit Lift
 
@@ -630,3 +573,5 @@ The Visit Lift Index of 60% indicates that the ad campaign led to a 60% increase
 This result shows that the Brand XYZ ad campaign was quite effective in driving footfall to the offline store. The significant lift (60%) suggests that the ad successfully encouraged more users to visit the offline store compared to the control group who did not see the ad.
 
 Visit Lift is a direct measure of your campaign's effectiveness. Positive lift indicates that your ads are successfully driving incremental footfall, while negative lift suggests the need for campaign adjustments.
+
+![](https://files.readme.io/8700b85fb9a382519f386eb6ffb612aebf3b2c132ea0c5950eb109302bc88992-image.png)
