@@ -9,17 +9,13 @@ Creating a Campaign Measurement
 
 Once you navigate to 'Visits Module' From the main menu on the left,  Click on the 'Create Measurement' button displayed on the right top corner of the visits module.
 
-![](https://files.readme.io/e579149229dd302b07715224281e089d2eb97c8f33a9b6b3015d3068b0c70d64-image.png)
-
-<br />
+![](https://files.readme.io/e888034ade926a9af943b6537e1787d81236d6a386df82b573246aa883ebb42c-image.png)
 
 You can measure website visitors coming from your OOH/DOOH campaigns.
 ​
 In order to start measuring your OOH/DOOH to website visitors, you will require the following information to complete this process.
 
-![](https://files.readme.io/1b86e849b66011ea3566f4e22f1ac6d2a321012961225d252b4831c3ee9b8336-image.png)
-
-<br />
+![](https://files.readme.io/62098e12e5410f53b079464f9858c6e5e499737c61cb1dc4af4c1ecd15170d75-image.png)
 
 Flight – How long you will be running your campaign. You may also specify your preferred attribution window
 
