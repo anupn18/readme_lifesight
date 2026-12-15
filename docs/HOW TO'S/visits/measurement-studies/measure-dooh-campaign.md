@@ -12,13 +12,13 @@ To begin with DOOH tracking, we need to the follow the steps provided below for 
 Click on the Visits icon displayed on the left side of the main menu.
 
 1. You can measure visitors to brand stores through digital campaigns.
-2. You can measure visitors to brand stores from your OOH/DOOH campaigns.<br />​
+2. You can measure visitors to brand stores from your OOH/DOOH campaigns.<br />
+
+   ![](https://files.readme.io/5fecc0c97b6a706cc64b0567ac233aee58e21c8b6fd5f5ce074a9b1002f8e9cf-image.png)
+
+   ​
 
 The Create Measurement wizard involves 4 Steps. You will need to enter several pieces of information to complete this process. Please prepare the information before you begin so you can easily generate the pixel and implement them.
-
-![](https://files.readme.io/8ada2e19f9faa41ddbc4d97b6be1abcd4ca529c008cbe4578475eca06a3a1965-image.png)
-
-<br />
 
 You will require the following information:
 
@@ -30,13 +30,7 @@ You will require the following information:
 
 ​Step 1 - Campaign Name and Flight
 
-<br />
-
 ![](https://files.readme.io/d5c2a278a0bc8cf1d4842171d6a1872ce538be3dbef46361a2b1c39b22a7464a-image.png)
-
-<br />
-
-![](../images/54bf69f390ba11617ae01ee5c0a688e3.png)
 
 In Step 1, please complete the following:
 
