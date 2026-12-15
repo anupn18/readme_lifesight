@@ -18,4 +18,4 @@ Brands typically have full visibility of what happens in the online world (e-com
 
 * Understand your website/app visitors' offline behaviour and patterns
 
-![](https://files.readme.io/7f5b812719800bbee0b1698291294186edad0292d1a5f5417157ed03c454b14d-image.png)
+![](https://files.readme.io/17941033161dbc1ee0b6245664d55999d77f61a05f0a6dd57cfc32c40c2a1d0d-image.png)
