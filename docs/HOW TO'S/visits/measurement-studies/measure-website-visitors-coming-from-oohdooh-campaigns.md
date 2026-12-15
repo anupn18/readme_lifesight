@@ -54,11 +54,9 @@ Note - All billboards should be onboarded prior to the campaign measurement crea
 If the selected campaign measurement type is DOOH
 Step 2(b) - Select DOOH Media Partner, Partner Budget & Impressions
 
-![](https://files.readme.io/bdf867f6cb8fd84b447023d48af774294feb68299d12aacabce0169680b6618a-image.png)
+![](https://files.readme.io/6968b11590ccdf54d061709c46bf49be0bb9f42598947f69c8cac38a43f922c0-image.png)
 
-<br />
-
-1. Select Media Partners : Choose DOOH as a Media Partner if you are measuring website visits from DOOH or pDOOH campaigns.
+1. Select Channels : Choose DOOH as a Channels if you are measuring website visits from DOOH or pDOOH campaigns.
 2. Partner Budget: Mention partner wise planned budget. Mentioning exact budgets would help in determining correct partner wise Cost per Visit (CPV).
 3. Partner Impressions: Based on the booked DOOH activity please add estimated impressions/contacts as per the media plan. For DOOH impressions means estimated contacts with DOOH campaign billboards.​
 
@@ -66,17 +64,15 @@ In case of DOOH attribution, choose the on-boarded DOOH Ad log file added as a D
 
 To know more about Ad logs on-boarding, please contact your account manager
 
-​Step 3 - Domain name
-
-![](https://files.readme.io/f4000f3f955a917871599208c6ff02089f720d7d35ade8bb221ffed880ebc149-image.png)
+## ​Step 3 - Domain name
 
 Enter the domain name for which you need to measure the website visits
 
 For example - [https://lifesight.io/](https://lifesight.io/)
 
-Once domain is added, hit ‘SAVE'.
+![](https://files.readme.io/c3d9663149791afbac6f5d64c2f76ced9d77b981aabc15ec19b88d23c8f76947-image.png)
 
-<br />
+Once domain is added, hit ‘SAVE'.
 
 Step 4 - Deploying the JavaScript SDK on your website
 Embed the following script into your Website header/footer or enable
@@ -84,10 +80,6 @@ Embed the following script into your Website header/footer or enable
 ```
 <script src="https://storage.googleapis.com/measure-insight/measureinsight.min.js" />
 ```
-
-<br />
-
-<br />
 
 **Recommendation - We recommend that you deploy the SDK in a way to ensure that we are able to capture visits to all pages on the website**
 
@@ -99,13 +91,9 @@ Step 1: Click on New Tag
 
 ![](https://files.readme.io/56dd353401ac519c5eaafba676b63c73825463b1cc105e2b524117cb1284bb29-image.png)
 
-<br />
-
 Step 2: Enter a tag name and click on the edit button next to tag configuration.
 
 ![](https://files.readme.io/0d29d5d20e6d34763a155f17aa484b3bd8260b7670c8faacecd760f988bb6721-image.png)
-
-<br />
 
 Step 3: Select Custom HTML Tag - This is to deploy the tag as a 3rd Party function loader
 
