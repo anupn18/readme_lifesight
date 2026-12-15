@@ -38,9 +38,9 @@ In Step 1, please complete the following:
 
 Override Checkbox: If you need to override the default attribution period, you can check the Override checkbox to set your own attribution start and end date.
 
-## Step 2 - Select OOH Media Partner, Partner Budget & Screens ​
+## Step 2 - Select Channel, Partner Budget & Screens ​
 
-1. Select Media Partners : Choose Out of Home as a Media partner if you are measuring footfalls from Static OOH billboards
+1. Select Channel : Choose Out of Home as a channel if you are measuring footfalls from Static OOH billboards
 2. Partner Budget: Mention partner wise planned budget. Mentioning exact budgets would help in determining correct partner wise Cost per Visit (CPV).
 3. Select screen: During the creation of measurements for Out-of-Home (OOH) advertising, select or add all the screens that need to be measured.
 
