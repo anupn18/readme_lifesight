@@ -11,16 +11,12 @@ Our Measurement module works using a pixel based implementation in your respecti
 
 Click on the Measurements icon displayed on the left side of the main menu.
 
-![](../images/d0a9343bc46a9384a7d874a6c93ce78f.png)
+![](https://files.readme.io/1137bafbd076ee412f4d23821699a9f960f80a5137f38c8ee1fab6c0492d6eed-image.png)
 
 1. You can measure visitors to brand stores through digital campaigns.
 2. You can measure visitors to brand stores from your OOH/DOOH campaigns.<br />​
 
 The Setup Measurement wizard involves 4 Steps. You will need to enter several pieces of information to complete this process. Please prepare the information before you begin so you can easily generate the pixel and implement them.
-
-![](https://files.readme.io/d38328df0644b8fc4306887129b69fc8c504b81a274127c7b7ba5dadb0c3f378-image.png)
-
-<br />
 
 You will require the following information:
 
