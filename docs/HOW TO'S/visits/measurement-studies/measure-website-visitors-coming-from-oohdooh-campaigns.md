@@ -40,16 +40,14 @@ If the selected campaign measurement type is OOH
 Step 2(a) - Select OOH Media Partner, Partner Budget & Screens
 ​
 
-![](https://files.readme.io/2b016d1967807863f9db890b9a1ec2c593f744b08900fa712db7fc7cda98a2e6-image.png)
+![](https://files.readme.io/f32097bff09bd2f5079bfaa17221a5e95d708832603f4311d37696d0cde8071f-image.png)
 
 1. Select Media Partners : Choose Out of Home as a Media partner if you are measuring website visits from Static OOH billboards.
 
 Note - All billboards should be onboarded prior to the campaign measurement creation with the help of your Account Manager
-​
 
 2. Partner Budget: Mention partner wise planned budget. Mentioning exact budgets would help in determining correct partner wise Cost per Visit (CPV).
-   ​
-   3\. Select screen: During the creation of measurements for Out-of-Home (OOH) advertising, select or add all the screens that need to be measured.
+3. Select screen: During the creation of measurements for Out-of-Home (OOH) advertising, select or add all the screens that need to be measured.
 
 ​Partner Impressions: Based on the booked OOH activity please add estimated impressions/contacts as per the media plan. For OOH impressions means estimated contacts with OOH campaign billboards.
 
