@@ -40,17 +40,15 @@ In Step 1, please complete the following:
 
 Override Checkbox: If you need to override the default attribution period, you can check the Override checkbox to set your own attribution start and end date.
 
-## ​Step 2 - Select DOOH Media Partner, Partner Budget & Impressions
+## ​Step 2 - Select Channel, Partner Budget & Impressions
 
-![](https://files.readme.io/d315a8ef5bc7362c2bfcd981abe833de972e60d83b889552de99046f0092366f-image.png)
+1. Select Media Partners : Choose DOOH as a Media Partner if you are measuring footfalls from DOOH or DOOH campaigns.​
 
-<br />
+2. Partner Budget: Mention partner wise planned budget. Mentioning exact budgets would help in determining correct partner wise Cost per Visit (CPV).<br />​
 
-![](../images/fc8fda75ffeebae76de913070470af61.png)
+   ![](https://files.readme.io/c36b2645a8a98be512d1a6669427b50257f99db7a932182cd053d1ad88ce55f8-image.png)
 
-1. Select Media Partners : Choose DOOH as a Media Partner if you are measuring footfalls from DOOH or pDOOH campaigns.<br />​
-
-2. Partner Budget: Mention partner wise planned budget. Mentioning exact budgets would help in determining correct partner wise Cost per Visit (CPV).<br />​<br />Partner Impressions: Based on the booked DOOH activity please add estimated impressions/contacts as per the media plan. For DOOH impressions means estimated contacts with DOOH campaign billboards.<br />​
+   Partner Impressions: Based on the booked DOOH activity please add estimated impressions/contacts as per the media plan. For DOOH impressions means estimated contacts with DOOH campaign billboards.<br />​
 
 3. In case of DOOH attribution, choose the on-boarded DOOH Ad log file added as a Data Source from the drop down to map the DOOH Attribution tracker to given DOOH billboards from the ad log files.<br />To know more about Ad logs on-boarding, please contact you account manager to onboard the adlogs.
    ​
@@ -63,8 +61,6 @@ Step 3 - Select Places
 
 <br />
 
-![](../images/24f2f1e7d2bdf634007af21b91307eb5.png)
-
 1. In Step 3, you have to select the places you want to track for your attribution places (also known as conversion places). This will be the locations you want to attribute your ad views/clicks/engagements to. To add places, you will need to search places either by Brands (i.e. Starbucks, KFC, McDonald's, etc.) OR Categories (i.e. Fast Food, Restaurant, Cinemas, etc) with further filtration available by ‘States’ and ‘Cities’. By default, the search will be limited to the country you operate in.
 2. Search Result: After you click Search, a list of locations will be displayed. In the example above, a search for Adidas in the state of Karnataka with city as Bangalore was done and there were 16 places found.
 3. Select Places : You can select multiple locations manually by clicking the checkbox from the list of available places. You can also 'Select All' to do so.
@@ -72,13 +68,9 @@ Step 3 - Select Places
 
 Step 4 - Select Competitors
 
-<br />
-
 ![](https://files.readme.io/796ec90a405b42fd68ffc4138f6259605d404657e2d5c943b7f11612c2fab4ce-image.png)
 
 <br />
-
-![](../images/29ce6b58fdae9d1d114d866bd553d6af.png)
 
 In Step 4, you can select upto three competitor brands to measure your campaign against. The system will automatically pick up the competitor store closest to your attributed brand store.
 
