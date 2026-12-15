@@ -11,8 +11,6 @@ To begin with DOOH tracking, we need to the follow the steps provided below for 
 
 Click on the Visits icon displayed on the left side of the main menu.
 
-![](../images/d0a9343bc46a9384a7d874a6c93ce78f.png)
-
 1. You can measure visitors to brand stores through digital campaigns.
 2. You can measure visitors to brand stores from your OOH/DOOH campaigns.<br />​
 
