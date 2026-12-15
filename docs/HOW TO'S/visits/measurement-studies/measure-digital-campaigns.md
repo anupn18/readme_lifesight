@@ -11,9 +11,7 @@ Our Measurement module works using a pixel based implementation in your respecti
 
 Click on the Create measurement button displayed on the right corner of the visits list page.
 
-![](https://files.readme.io/a765889a52653451393ca99f9851a6741d6ad9a89a2bd5d1479f9c01ba52de40-image.png)
-
-<br />
+![](https://files.readme.io/575c213ed9abdd80be20942f0ec6b94c8c293fcf6ef30b4e4d7f9e28aa450c5c-image.png)
 
 You can measure visitors to brand stores through digital campaigns.
 
@@ -35,9 +33,7 @@ Competitors - You can add max 3 brands as competition.
 
 **Step 1 - Campaign name and Flight**
 
-![](https://files.readme.io/13e732ff914526c64397baf0a4cfd26cdf9d96bf08c1d062269965ac20f4493f-image.png)
-
-<br />
+![](https://files.readme.io/ee9d16c47f5cf4c400c6bee268771cdb3a9c97ead2572f291b7cda9e922e7c04-image.png)
 
 In Step 1, please complete the following:
 
@@ -51,11 +47,11 @@ Override Checkbox: If you need to override the default attribution period, you c
 
 **Step 2 - Select Media Partner, Partner Budget & Impressions**
 
-![](https://files.readme.io/f95a55408749754301a481b8a14e8d00c66a4ea7528ff6a08c9aa8e49e68b692-image.png)
-
-<br />
+![](https://files.readme.io/5dd17813d65cd8a162c838c63427c3c8705dc510a5c821f632ee85d8b208e8f6-image.png)
 
 Select Media Partners : Choose from a list of Media partners that you are running your digital campaign on.
+
+![](https://files.readme.io/1436a282770c00314c07942c0c254cea9eca2dfcc414c655afe5e81342a1b527-image.png)
 
 Partner Budget: Mention partner wise planned budget. Mentioning exact budgets would help in determining correct partner wise Cost per Visit  (CPV).
 
@@ -65,9 +61,7 @@ Enable Conversion Data: In case you want to enable the In-flight optimization fe
 
 **Step 3 - Select Places**
 
-![](https://files.readme.io/523b56e5e2e66d6808d1b97f90095059ad379a6be5e21f1f2fe439acd3dfa9d9-image.png)
-
-<br />
+![](https://files.readme.io/f3fa3fd248f53b2634bae4c48edf3444838de7052da763687194d3aacac94d4d-image.png)
 
 In Step 3, you have to select the places you want to track for your attribution places (also known as conversion places). This will be the locations you want to attribute your ad views/clicks/engagements to. To add places, you will need to search places either by Brands (i.e. Starbucks, KFC, McDonald's, etc.) OR Categories (i.e. Fast Food, Restaurant, Cinemas, etc) with further filtration available by ‘States’ and ‘Cities’. By default, the search will be limited to the country you operate in.
 
@@ -97,9 +91,7 @@ In Step 5, select the ‘Media Partner’ that you have selected at time of trac
 
 You can now copy the tracking code and paste in your respective selected media partner interface.
 
-![](https://files.readme.io/e3b1b8c18ea6660eb296639e8f05b744934768a4f6ef27d9f0fdeca80653f492-image.png)
-
-<br />
+![](https://files.readme.io/7b22edf94094a91075f7283a32d050f414ebabec3a846a26214487ecb50faa85-image.png)
 
 The trackers will look similar to the above figure.
 
