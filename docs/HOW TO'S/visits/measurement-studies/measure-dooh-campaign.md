@@ -34,9 +34,9 @@ You will require the following information:
 
 In Step 1, please complete the following:
 
-1. Campaign Name: Enter a meaningful name to represent your campaign (i.e. Summer Campaign, New Year Promo, Holiday Campaign, etc.)<br />​
-2. Campaign Flight: You can set campaign flight dates by selecting the campaign start and end dates accordingly.<br />​
-3. Attribution Flight: Set the attribution start and end date if you want to manually set the attribution window. If you don’t wish to set the attribution date manually, the system will automatically set the attribution window.<br />​
+1. Campaign Name: Enter a meaningful name to represent your campaign (i.e. Summer Campaign, New Year Promo, Holiday Campaign, etc.)
+2. Campaign Flight: You can set campaign flight dates by selecting the campaign start and end dates accordingly.
+3. Attribution Flight: Set the attribution start and end date if you want to manually set the attribution window. If you don’t wish to set the attribution date manually, the system will automatically set the attribution window.
 
 Override Checkbox: If you need to override the default attribution period, you can check the Override checkbox to set your own attribution start and end date.
 
