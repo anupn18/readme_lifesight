@@ -1,7 +1,7 @@
 ---
 title: Activate Facebook Conversation Feed
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: noindex
 ---
