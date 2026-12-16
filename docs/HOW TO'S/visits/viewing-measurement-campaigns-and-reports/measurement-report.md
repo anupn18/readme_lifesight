@@ -9,7 +9,7 @@ This resource provides clear definitions and explanations for key marketing metr
 
 ## 1: Overview
 
-![](https://files.readme.io/209b9d8241c21bafab66cc7e215f103a352efc0ffdfeaa6d3872161a5438b996-image.png)
+![](https://files.readme.io/6556de8dcfa1d1a7f52b54a86c2c4de927114955a6f973370b323241d024caa0-image.png)
 
 ### Key Metrics
 
