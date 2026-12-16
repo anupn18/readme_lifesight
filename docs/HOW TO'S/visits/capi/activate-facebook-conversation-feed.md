@@ -3,7 +3,7 @@ title: Activate Facebook Conversation Feed
 deprecated: false
 hidden: false
 metadata:
-  robots: index
+  robots: noindex
 ---
 This guide will walk you through the process of activating and setting up Lifesight's real-time footfall measurement solution on Facebook.
 
