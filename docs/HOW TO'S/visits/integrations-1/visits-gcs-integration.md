@@ -7,18 +7,20 @@ metadata:
 ---
 ### Uploading a new AdLog file through Google Cloud Storage:
 
-1. Click Data in the navbar.
+1. Click Data Sources sub-tab.
 2. Click the **Google Cloud Storage** connector card.&#x20;
 
-![](https://files.readme.io/e428515f757a748d5fb272eab941ebd33501aaa39e399dede8d47507406b0815-image.png)
+   ![](https://files.readme.io/e537d23a631d748c27d61d7f6be5ac63b21f7d22b1a9978538d25ba6f68ace6c-image.png)
 
-3. You are taken to the list of imported GCS files (Empty list if this is the first upload). Click **Add new Integration** to upload a new GCS file.
+3) You are taken to the list of imported GCS files (Empty list if this is the first upload). Click **Add new Integration** to upload a new GCS file.
 
-![](https://files.readme.io/52be09c3af008644411e5f2a8fdf969196df15f1d3792eb1c50c5f70f6d9f6d0-image.png)
+![](https://files.readme.io/d91e4c7ed741b8276417a7c78a3a8b2e4e994ba9d3291cda21a83478e99fa96c-image.png)
+
+Click on `+ Add` button on top-right
 
 **GCS credential modal:**
 
-![](https://files.readme.io/ba4a7a2adb571bb3a373966353ea65cb57c8381afac95471101914a73b740931-image.png)
+![](https://files.readme.io/c12a4e53306b06518fda066492dc2eea9f9f9fcfda05ff57cfe3fcd0f920bcd4-image.png)
 
 4. **Details Required:**
    1. **Data Source Name:&#x20;**&#x44;ata Source Name must not contain spaces. Valid characters are `A-Z, a-z, 0-9 and underscore (_)`&#x20;
