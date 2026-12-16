@@ -5,29 +5,22 @@ hidden: false
 metadata:
   robots: index
 ---
-Creating a Campaign Measurement
-
-Once you navigate to 'Visits Module' From the main menu on the left,  Click on the 'Create Measurement' button displayed on the right top corner of the visits module.
+Once you navigate to 'Visits Module' From the Measurement main menu on the left,  Click on the 'Create Measurement' button displayed on the right top corner of the visits module.
 
 ![](https://files.readme.io/e888034ade926a9af943b6537e1787d81236d6a386df82b573246aa883ebb42c-image.png)
 
-You can measure website visitors coming from your OOH/DOOH campaigns.
-​
-In order to start measuring your OOH/DOOH to website visitors, you will require the following information to complete this process.
+You can measure website visitors coming from your OOH/DOOH campaigns. ​In order to start measuring your OOH/DOOH to website visitors, you will require the following information to complete this process.
 
 ![](https://files.readme.io/62098e12e5410f53b079464f9858c6e5e499737c61cb1dc4af4c1ecd15170d75-image.png)
 
-Flight – How long you will be running your campaign. You may also specify your preferred attribution window
-
-Partners – Which Delivery Partners you will be running your campaigns on.
-
-Budgets – How much you are spending on each Partners
-
-Domain - Domain for which you will measure visitors
+- [ ] Flight – How long you will be running your campaign. You may also specify your preferred attribution window
+- [ ] Partners – Which Delivery Partners you will be running your campaigns on.
+- [ ] Budgets – How much you are spending on each Partners
+- [ ] Domain - Domain for which you will measure visitors
 
 The Ad Measurement wizard involves 4 Steps.
 
-​Step 1 - Campaign Name and Flight
+# ​Step 1 - Campaign Name and Flight
 
 Please complete the following:
 
@@ -74,7 +67,8 @@ For example - [https://lifesight.io/](https://lifesight.io/)
 
 Once domain is added, hit ‘SAVE'.
 
-Step 4 - Deploying the JavaScript SDK on your website
+#### Step 4 - Deploying the JavaScript SDK on your website
+
 Embed the following script into your Website header/footer or enable
 
 ```
