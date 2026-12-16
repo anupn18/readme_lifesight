@@ -5,7 +5,7 @@ hidden: false
 metadata:
   robots: index
 ---
-**Creating a Measurement Tracker**
+# **Creating a Measurement Tracker**
 
 Our Measurement module works using a pixel based implementation in your respective DSP or ad network. To begin, you will need to complete the “Create Measurement” process that will then generate the pixel (tag) to be implemented. This will allow the tool to generate reports that you can use to attribute your campaigns to offline store visits as well as optimize your campaigns.
 
@@ -14,17 +14,17 @@ Click on the Measurements icon displayed on the left side of the main menu.
 ![](https://files.readme.io/1137bafbd076ee412f4d23821699a9f960f80a5137f38c8ee1fab6c0492d6eed-image.png)
 
 1. You can measure visitors to brand stores through digital campaigns.
-2. You can measure visitors to brand stores from your OOH/DOOH campaigns.<br />​
+2. You can measure visitors to brand stores from your OOH/DOOH campaigns.​
 
 The Setup Measurement wizard involves 4 Steps. You will need to enter several pieces of information to complete this process. Please prepare the information before you begin so you can easily generate the pixel and implement them.
 
 You will require the following information:
 
-* Flight – How long you will be running your campaign. You may also specify your preferred attribution window
-* Partners – Which Delivery Partners you will be running your campaigns on.
-* Budgets – How much you are spending on each Partners
-* Places – Where you want to attribute your campaigns to.
-* Competitors - You can add max 3 brands as competition.
+- [ ] Flight – How long you will be running your campaign. You may also specify your preferred attribution window
+- [ ] Partners – Which Delivery Partners you will be running your campaigns on.
+- [ ] Budgets – How much you are spending on each Partners
+- [ ] Places – Where you want to attribute your campaigns to.
+- [ ] Competitors - You can add max 3 brands as competition.
 
 ## ​Step 1 - Campaign Name and Flight
 
@@ -57,7 +57,7 @@ Override Checkbox: If you need to override the default attribution period, you c
 
 ![](https://files.readme.io/d22bb543f8e94dee587f68fe560e85e2eb0b8d2d9844e1e993e3acc9476f3347-image.png)
 
-Step 4 - Select Competitors
+# Step 4 - Select Competitors
 
 In Step 4, you can select upto three competitor brands to measure your campaign against. The system will automatically pick up the competitor store closest to your attributed brand store.
 
