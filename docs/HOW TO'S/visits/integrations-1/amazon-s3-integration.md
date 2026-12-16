@@ -7,7 +7,7 @@ metadata:
 ---
 ### Uploading a new AdLog file through Amazon S3:
 
-1. Click Data in the navbar.
+1. Click Data Sources sub-tab.
 2. Click the **Amazon S3** connector card which has the **Visits** tag.
 
    ![](https://files.readme.io/405107078f82bb5adbbde3a0bc8fd086e6b10d798cad6fe6d166732d4fb7cdb7-image.png)
