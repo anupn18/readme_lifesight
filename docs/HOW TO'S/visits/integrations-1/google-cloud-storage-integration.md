@@ -1,5 +1,5 @@
 ---
-title: Google Cloud Storage Integration
+title: visits-gcs-integration
 deprecated: false
 hidden: false
 metadata:
