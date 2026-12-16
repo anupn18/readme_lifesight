@@ -17,10 +17,6 @@ For all platforms, kindly ensure to add the landing page of your campaign in Lif
 
    ![](https://files.readme.io/95fdbb89a86e6b89188bf2f511a52218807e09fc4741ba07bbdbc80eb9143974-image.png)
 
-<br />
-
-![](../images/a35f80d6a19efa4425f3e908096fb82c.png)
-
 ## **Google Ads, Google Ads (YouTube) and Pmax Implementation:**
 
 Follow these steps to add the trackers:
@@ -38,8 +34,6 @@ Example: [https://test.io/](https://test.io/)
 
 3. Navigate to Tracking Template: The Tracking Template is where the third-party click tracker is to be added. This template allows Google Ads to track clicks through the third-party tracker before redirecting the user to the Final URL
 4. Paste the Click tracker URL taken from LifeSight UI and add the tracker in the Tracking Template placeholder. Click on the save button.<br />**Example:**<br />[https://pixel.ad.lifesight.io/pixel/event/XXXXXX?event=CLICK\&crid=\{'\{creative\}'\}\&channel=gads\&cv=\[cv\]\&cb=%25%25CACHEBUSTER%25%25\&db_redirect=NO\&redirect=](https://pixel.ad.lifesight.io/pixel/event/XXXXXX?event=CLICK\&crid=%7Bcreative%7D\&channel=gads\&cv=\[cv]\&cb=%25%25CACHEBUSTER%25%25\&db_redirect=NO\&redirect=https%3A%2F%2Ftest.io%2F){'{lpurl}'}
-
-![](../images/f7eee9213b0162c412bbee77cb91e9d0.png)
 
 ## **Lifesight Third-Party Click Tracker Implementation in TTD:**
 
@@ -122,8 +116,6 @@ Create an Event tag at the DCM campaign level and apply the same to placements y
 In DCM >> Campaign >> Properties
 
 ![](https://files.readme.io/5efd1c9daf55b6cbfe3eb50e7c993637168262b6d54062974b7a642d58fe0c4a-image.png)
-
-![](../images/ee3aaef1268a9f031dce4567f64dee5e.png)
 
 Copy the Lifesight click tracker till ‘Redirect=‘ as shown below
 
