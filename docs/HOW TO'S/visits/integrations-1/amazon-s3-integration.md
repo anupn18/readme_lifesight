@@ -10,15 +10,15 @@ metadata:
 1. Click Data in the navbar.
 2. Click the **Amazon S3** connector card which has the **Visits** tag.
 
-![](https://files.readme.io/a879c6540260adc1376f026810aad1bcb8dbaa27035f6c20f58426235adad820-image.png)
+   ![](https://files.readme.io/405107078f82bb5adbbde3a0bc8fd086e6b10d798cad6fe6d166732d4fb7cdb7-image.png)
 
-3. You are taken to the list of imported S3 files (Empty list if this is the first upload). Click **Add new Integration** to upload a new s3 file.
+3) You are taken to the list of imported S3 files (Empty list if this is the first upload). Click **Add new Integration** to upload a new s3 file.
 
-![](https://files.readme.io/c8ef28d2a6b1f386869834a9c617f631979db0e8b5639acc26543afe1e666a28-image.png)
+   ![](https://files.readme.io/0a295ed3a2e9a488071e86e6dc0e5deae120917a1cce0579fef9e1b8da7dd3bf-image.png)
 
 **S3 credential modal:**
 
-![](https://files.readme.io/c187269651b53e869548f328a77cdfe0fdf0a508a00c2b3e062f4e6de0cbe40d-image.png)
+![](https://files.readme.io/89e1ec702371630a4c29acded4d312eaee2310f3da5b866c71682f32b324a88b-image.png)
 
 4. **Details Required:**
    1. **Data Source Name:&#x20;**&#x44;ata Source Name must not contain spaces. Valid characters are `A-Z, a-z, 0-9 and underscore (_)`&#x20;
