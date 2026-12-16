@@ -1,7 +1,7 @@
 ---
 title: Footfall Analysis with Enhanced Facebook Campaign Report Integration
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
