@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Map Field From Source in Lifesight
+  description: >-
+    Learn how to map a field from a data source in Lifesight. Point one column
+    or several at the right field, preview the result, and follow a worked
+    example.
   keywords:
     - Lifesight Field Mapping
 ---
