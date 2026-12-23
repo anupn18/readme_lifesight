@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Explore the Lifesight Partner Program for agencies. Get platform access,
+    partner resources and dedicated support to offer clients better marketing
+    measurement.
   robots: index
 next:
   description: ''
