@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what the halo effect is in marketing mix modeling, how it can distort
+    the credit given to each channel, and why accounting for it improves
+    decisions.
   robots: index
 next:
   description: ''
