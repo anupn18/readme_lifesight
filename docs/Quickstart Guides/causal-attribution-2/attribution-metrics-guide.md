@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Attribution metrics guide
+  description: >-
+    Use this attribution metrics guide to see what each Lifesight metric
+    measures, how it is calculated, and which one to lead with for each budget
+    decision.
   robots: noindex
 ---
 Attribution in Lifesight gives you every number you need to judge your marketing in one place, from what platforms report to what your spend actually caused and whether it's on plan. It combines four groups of metrics: incremental performance, platform-reported performance, spend and pacing, and recommendations.&#x20;
