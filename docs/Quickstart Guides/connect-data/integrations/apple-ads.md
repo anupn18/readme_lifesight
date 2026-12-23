@@ -4,6 +4,10 @@ excerpt: Bring your Apple Ads App Store and Apple Maps campaigns into Lifesight.
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Set up the Apple Ads integration, now in beta, to bring App Store and Apple
+    Maps campaign data into Lifesight. See the required role, data and
+    limitations.
   robots: index
 ---
 <Callout icon="📘" theme="info">
