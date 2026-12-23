@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Geo test data schema
+  description: >-
+    Prepare your geo test data schema in Lifesight. Map the fields that measure
+    lift, format your file for a clean upload, and provide enough historical
+    data.
   keywords:
     - Lifesight experiments
   robots: noindex
