@@ -5,7 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what NRMSE (normalized root mean squared error) means, how the formula
+    works, how to interpret it, and how it is used in marketing mix modeling.
   robots: index
 next:
   description: ''
