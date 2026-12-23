@@ -7,7 +7,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to set budget allocation constraints by channel. Compare narrow
+    and wide limits, read saturation curves, and avoid being too conservative.
   robots: index
 next:
   description: ''
