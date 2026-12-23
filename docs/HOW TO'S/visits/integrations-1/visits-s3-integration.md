@@ -1,5 +1,6 @@
 ---
 title: visits-s3-integration
+excerpt: Find step-by-step guide to integrate Amazon S3 source.
 deprecated: false
 hidden: false
 metadata:
