@@ -3,6 +3,10 @@ title: Activate TTD Conversion Feed
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Activate footfall measurement on The Trade Desk with Lifesight. See the
+    advertiser details and locations you need, and how to access attribution
+    reports.
   robots: index
 ---
 Prerequisites:<br />To activate Lifesight’s Footfall Measurement on The Trade Desk, you’ll need:
