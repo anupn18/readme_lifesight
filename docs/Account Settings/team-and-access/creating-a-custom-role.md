@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Create a custom role in Lifesight
+  description: >-
+    Learn how to create a custom role in Lifesight. Start from a preset, then
+    grant read, manage and action rights by module for the exact access you
+    need.
   keywords:
     - Lifesight custom role
   robots: index
