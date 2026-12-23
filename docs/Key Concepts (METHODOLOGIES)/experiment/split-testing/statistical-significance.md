@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what statistical significance means in split testing, how confidence
+    intervals work, and how to choose the right significance test for your
+    campaign.
   robots: index
 next:
   description: ''
