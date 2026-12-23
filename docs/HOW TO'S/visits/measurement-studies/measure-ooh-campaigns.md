@@ -3,6 +3,10 @@ title: Measure OOH Campaigns
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Learn how to measure store visits from OOH campaigns in Lifesight. Set the
+    flight, channel, budget and screens, then select your places and
+    competitors.
   robots: index
 ---
 # **Creating a Measurement Tracker**
