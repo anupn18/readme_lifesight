@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what baseline means in marketing mix modeling: the sales or KPI
+    performance you would expect with no marketing activity, and why it matters
+    in MMM.
   robots: index
 next:
   description: ''
