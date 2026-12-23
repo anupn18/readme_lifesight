@@ -3,6 +3,10 @@ title: Measure DOOH Campaign
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Learn how to measure store visits from DOOH campaigns in Lifesight. Set up
+    the campaign, add channel, budget and impressions, then pick your store
+    places.
   robots: index
 ---
 To begin with DOOH tracking, we need to the follow the steps provided below for effective attribution of your campaigns to offline store visits as well as optimize your campaigns.
