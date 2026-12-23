@@ -5,6 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ' Causal Graph: See how your channels work together'
+  description: >-
+    Use the causal graph in Lifesight to see how your marketing drivers connect,
+    trace direct and indirect paths, and check model confidence in each channel.
   keywords:
     - Lifesight Causal Graph
   robots: noindex
