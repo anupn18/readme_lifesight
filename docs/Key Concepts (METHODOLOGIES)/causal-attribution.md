@@ -7,15 +7,17 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what causal attribution is and how it calibrates platform-reported
+    results with incrementality. Covers benchmarks, implementation and detailed
+    examples.
   robots: index
 next:
   description: ''
   pages:
     - type: link
       title: Modern Measurement Playbook by Google
-      url: >-
-        https://www.thinkwithgoogle.com/intl/en-emea/marketing-strategies/data-and-measurement/drive-business-goals-modern-measurement/
+      url: https://www.thinkwithgoogle.com/intl/en-emea/marketing-strategies/data-and-measurement/drive-business-goals-modern-measurement/
 ---
 > **Note**: To use Causal Attribution, you must be subscribed to both MTA and MMM solutions. If you're not subscribed, please reach out to [support@lifesight.io](mailto:support@lifesight.io) for assistance.
 
