@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: 'Model Refresh: Refresh your marketing model with the latest data'
+  description: >-
+    Learn how an MMM refresh adds new periods of data while keeping your model's
+    structure. Run, track and repeat refreshes in Lifesight, and fix failed
+    ones.
   keywords:
     - Lifesight Model Refresh
   robots: noindex
