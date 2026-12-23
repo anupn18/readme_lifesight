@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ' Model Retraining: Keep the model fresh as your data changes'
+  description: >-
+    Learn when and how to do MMM retraining in Lifesight. Build a new version
+    with fresh calibration or settings, then compare it with the original and
+    promote it.
   keywords:
     - Lifesight Model Retraining
   robots: noindex
