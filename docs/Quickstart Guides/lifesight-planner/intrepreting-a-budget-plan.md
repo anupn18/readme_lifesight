@@ -8,8 +8,9 @@ hidden: false
 metadata:
   title: Intrepreting a plan
   description: >-
-    Understand what your forecast, recommendations, and saturation curves mean
-    so you can act on your plan with confidence.
+    Learn how to interpret a marketing budget plan in Lifesight. Read headline
+    metrics, spend shifts, forecasts and saturation curves, then compare
+    scenarios.
   keywords:
     - Intrepreting a plan
   robots: noindex
