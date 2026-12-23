@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: How to add Integrations
+  description: >-
+    Add marketing data integrations in Lifesight. See supported connectors,
+    connect ad platforms, files and warehouses, and check that your data keeps
+    refreshing.
   keywords:
     - Lifesight
     - Integrations
