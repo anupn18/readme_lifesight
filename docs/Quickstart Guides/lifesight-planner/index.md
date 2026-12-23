@@ -6,6 +6,10 @@ excerpt: >-
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Use the marketing budget planner in Lifesight to model scenarios, compare
+    allocations side by side, and find the spend mix most likely to hit your
+    goal.
   robots: noindex
 ---
 Planner helps you decide where your next dollar should go before you spend it. Using your promoted Marketing Mix Model (the MMM your team has approved as the source of truth for planning), you can model different media and commercial scenarios, compare them side by side, and find the allocation most likely to hit your budget or revenue goals.
