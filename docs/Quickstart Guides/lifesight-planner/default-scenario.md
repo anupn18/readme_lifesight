@@ -8,8 +8,9 @@ hidden: false
 metadata:
   title: Set your default scenario
   description: >-
-    Promote your strongest scenario so your team plans, paces, and deploys from
-    the same approved plan.
+    Learn how to set a default scenario in Lifesight Planner. Promote your
+    approved plan so everyone plans, paces and deploys spend from the same
+    numbers.
   keywords:
     - Lifesight default scenario
   robots: noindex
