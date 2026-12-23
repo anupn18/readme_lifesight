@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Map a source to a channel
+  description: >-
+    Learn how to map a data source to a marketing channel in Lifesight, whether
+    the channel sits in a column, spans several columns or covers the whole
+    file.
   keywords:
     - Lifesight
     - Source Channel
