@@ -8,9 +8,9 @@ link:
 metadata:
   title: What Is Lifesight? | Agentic Unified Marketing Measurement
   description: >-
-    What is Lifesight? Learn how Lifesight combines MMM, incrementality,
-    attribution, and forecasting to deliver a unified view of marketing
-    performance.
+    Learn what Lifesight is: a agentic unified marketing measurement platform
+    that combines causal MMM, geo testing and attribution to show each channel's
+    true impact.
   keywords:
     - What is lifesight
   robots: index
