@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Lifesight X Reddit Ads
+  description: >-
+    Set up the Reddit Ads integration to pull campaign and account data into
+    Lifesight. See what data syncs, what you need before you start, and common
+    fixes.
   keywords:
     - Lifesight
     - Reddit Ads
