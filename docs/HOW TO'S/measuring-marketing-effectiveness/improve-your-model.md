@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to improve your marketing mix model with better inputs. See how
+    promotional offers and experiments lead to sharper forecasts and ROI
+    estimates.
   robots: index
 next:
   description: ''
