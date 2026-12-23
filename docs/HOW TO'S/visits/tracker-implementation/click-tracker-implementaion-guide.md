@@ -3,6 +3,10 @@ title: Click Tracker Implementaion Guide
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Set up a Lifesight click tracker step by step on Facebook, Google Ads,
+    YouTube, The Trade Desk, Xandr, Google Ad Manager, Yahoo, X and InMobi
+    campaigns.
   robots: index
 ---
 For all platforms, kindly ensure to add the landing page of your campaign in Lifesight click tracker under Redirect macro. Step 6 in [https://support.lifesight.io/en/articles/9025854-measure-digital-campaigns](https://support.lifesight.io/en/articles/9025854-measure-digital-campaigns)
