@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: TikTok in Creatives
+  description: >-
+    Run TikTok creative analysis in Lifesight alongside Meta and Google ads.
+    Score each TikTok ad, compare incremental return, and decide where to move
+    budget.
   keywords:
     - TikTok in Creatives
   robots: index
