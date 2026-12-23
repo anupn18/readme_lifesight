@@ -7,7 +7,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how multi-touch attribution shares credit across the customer journey.
+    Compare time decay, U-shaped and linear models, with formulas and examples.
   robots: index
 next:
   description: ''
