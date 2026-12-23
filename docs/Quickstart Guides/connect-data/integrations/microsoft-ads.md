@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Lifesight X Microsoft
+  description: >-
+    Set up the Microsoft Ads integration to bring Bing search and audience spend
+    into Lifesight. See what data syncs, what to prepare, and how to
+    troubleshoot.
   keywords:
     - Lifesight
     - Microsoft Ads
