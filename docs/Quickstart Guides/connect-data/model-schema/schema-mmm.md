@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Build a schema for Marketing Mix Modelling
+  description: >-
+    Build a marketing mix modeling schema in Lifesight. Choose the KPI, media
+    and context variables, set the causal graph, and check the preview before
+    saving.
   keywords:
     - Lifesight Model Schema
 ---
