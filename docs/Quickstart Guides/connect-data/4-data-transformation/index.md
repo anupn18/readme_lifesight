@@ -6,6 +6,9 @@ excerpt: >-
 hidden: false
 metadata:
   title: Data Transformation Lifesight
+  description: >-
+    Learn how data transformation in Lifesight gives every platform's fields one
+    meaning. Map sources, set up fields, and make reports and models comparable.
   keywords:
     - Lifesight
     - Data transformation
