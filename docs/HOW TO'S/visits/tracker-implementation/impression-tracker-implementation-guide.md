@@ -3,6 +3,9 @@ title: Impression Tracker Implementation Guide
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Set up a Lifesight impression tracker step by step in DV360, The Trade Desk,
+    Xandr, Google Ad Manager, Yahoo DSP, InMobi, Adform and Campaign Manager.
   robots: index
 ---
 # Impression Tracker Implementation Guide
