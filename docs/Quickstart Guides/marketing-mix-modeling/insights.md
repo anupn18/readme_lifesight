@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: MMM Insights
+  description: >-
+    Explore MMM insights in Lifesight. See which channels drive your outcomes,
+    how that has changed over time, and how much of your results comes from
+    baseline.
   keywords:
     - Lifesight Insights
   robots: noindex
