@@ -5,7 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what goodness of fit means in marketing mix modeling, how R-square
+    shows how closely predictions match actual data, and what score to aim for.
   robots: index
 next:
   description: ''
