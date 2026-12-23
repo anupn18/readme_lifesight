@@ -6,6 +6,10 @@ excerpt: >-
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Learn how the allocation score in Lifesight decides which campaigns and ad
+    sets get a bigger share of a budget change, and what it looks like in
+    Deploy.
   robots: index
 ---
 Allocation scores make sure every budget change in Deploy lands where it will do the most good, so your strongest campaigns get more of any increase. Behind every recommendation in Deploy is an allocation score, calculated by the causal engine. This score decides how plan-level budget changes are shared across your campaigns and ad sets, fairly and logically.
