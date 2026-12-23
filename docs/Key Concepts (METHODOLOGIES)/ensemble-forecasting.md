@@ -4,6 +4,10 @@ excerpt: How it works and how Lifesight implements it end‑to‑end.
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Learn how ensemble forecasting combines causal MMM, time-series and
+    experiment-based models into one probabilistic forecast for profit-aligned
+    planning.
   robots: index
 ---
 Ensemble forecasting combines multiple models—causal MMM, time‑series with exogenous drivers, and experiment‑informed uplift—into a single, probabilistic forecast that powers profit‑aligned planning and risk‑aware decision‑making.
