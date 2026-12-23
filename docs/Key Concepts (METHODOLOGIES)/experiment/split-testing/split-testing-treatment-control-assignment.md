@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to assign treatment and control groups in marketing experiments.
+    Compare random and stratified random assignment, with a worked example of
+    each.
   robots: index
 next:
   description: ''
