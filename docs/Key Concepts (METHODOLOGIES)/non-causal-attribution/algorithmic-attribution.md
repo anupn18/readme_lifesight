@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how algorithmic attribution, or data-driven attribution, credits
+    touchpoints by their real impact, using converting and non-converting
+    journeys.
   robots: index
 next:
   description: ''
