@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how touch-based attribution assigns credit for a conversion. Compare
+    single-touch, multi-touch, view-through and algorithmic methods, and choose
+    one.
   robots: index
 next:
   description: ''
