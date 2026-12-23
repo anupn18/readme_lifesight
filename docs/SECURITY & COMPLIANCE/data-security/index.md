@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Find Lifesight data security and compliance information in one place, with
+    details on how the platform approaches GDPR, SOC 2 and ISO 27001
+    requirements.
   robots: index
 next:
   description: ''
