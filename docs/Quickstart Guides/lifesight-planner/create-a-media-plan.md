@@ -8,8 +8,9 @@ hidden: false
 metadata:
   title: Build a media plan
   description: >-
-    Create a scenario, forecast its impact, and turn the strongest option into a
-    plan your team can act on
+    Learn how to build a media plan in Lifesight Planner. Choose a model and
+    goal, set your budget and constraints, run the scenario, and promote the
+    best plan.
   keywords:
     - Build a media plan
   robots: noindex
