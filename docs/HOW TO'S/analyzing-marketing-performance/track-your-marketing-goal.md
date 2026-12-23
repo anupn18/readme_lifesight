@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to track marketing goal progress in Lifesight. Run an MMM with
+    your outcome KPI, set a default plan, then follow revenue or leads in the
+    Goals tab.
   robots: index
 next:
   description: ''
