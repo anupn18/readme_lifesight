@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Model Review
+  description: >-
+    Learn how to review marketing mix models in Lifesight. Compare trained
+    models, pick the right one and time period, and manage promotion, planning
+    and archiving.
   keywords:
     - Lifesight Model Overview
   robots: noindex
