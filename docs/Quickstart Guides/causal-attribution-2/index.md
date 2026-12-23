@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: 'Causal Attribution: See What Truly Drives Revenue in Lifesight'
+  description: >-
+    See how causal attribution in Lifesight shows which channels, campaigns and
+    ad sets drive revenue, and keeps your spend and pacing aligned with your
+    plan.
   keywords:
     - Lifesight Causal Attribution
   robots: noindex
