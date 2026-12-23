@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Profit & Cost Settings in Lifesight
+  description: >-
+    Set up profit and cost settings in Lifesight to turn revenue into profit.
+    Enter monthly costs to see incremental profit, iPOAS and LTV-to-CPA in your
+    results.
   keywords:
     - Lifesight Configuration
   robots: noindex
