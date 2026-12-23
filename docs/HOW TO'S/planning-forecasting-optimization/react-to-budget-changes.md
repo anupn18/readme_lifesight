@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to handle marketing budget cuts and increases in Lifesight. Use
+    your MMM to replan investments after a cut, or decide where extra spend
+    should go.
   robots: index
 next:
   description: ''
