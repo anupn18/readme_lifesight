@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to plan for seasonality and promotions in Lifesight. Review past
+    event impact, forecast future trends, and optimize spend for your next
+    campaign.
   robots: index
 next:
   description: ''
