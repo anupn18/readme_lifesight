@@ -6,6 +6,10 @@ excerpt: >-
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Set up the Snowflake integration to bring revenue, CRM, pricing and spend
+    tables into Lifesight. Create the key files and user, then connect step by
+    step.
   robots: index
 ---
 Snowflake is the cloud data warehouse where many teams keep the data that does not live in an ad platform: revenue and orders, organic and CRM activity, pricing, promotions, and spend from channels with no connector of their own.
