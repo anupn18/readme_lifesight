@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Setting up your Lifesight Workspace
+  description: >-
+    Set up your Lifesight workspace before you invite your team or connect data.
+    Find workspace settings, choose reporting defaults, and lock your week start
+    day.
   keywords:
     - Lifesight Workspace Settings
   robots: index
