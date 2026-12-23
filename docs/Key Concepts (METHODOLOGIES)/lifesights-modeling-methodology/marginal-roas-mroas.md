@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what marginal ROAS (mROAS) is, how it differs from ROAS, and how
+    Lifesight calculates it with adstock and saturation to value your next ad
+    dollar.
   robots: index
 next:
   description: ''
