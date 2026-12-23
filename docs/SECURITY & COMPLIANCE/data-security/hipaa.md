@@ -5,7 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Lifesight is working toward HIPAA compliance. See what is in progress and
+    how it will support the privacy and protection of sensitive healthcare data.
   robots: index
 next:
   description: ''
