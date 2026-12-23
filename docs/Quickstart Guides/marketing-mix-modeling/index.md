@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: 'Marketing Mix Modeling: see what your marketing is actually driving'
+  description: >-
+    See how marketing mix modeling works in Lifesight. Move from raw data to
+    channel contribution, review your model, and decide where to invest budget
+    next.
   keywords:
     - Lifesight Marketing Mix Modeling
   robots: noindex
