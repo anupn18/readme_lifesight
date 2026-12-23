@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how incrementality testing shows what your marketing actually caused.
+    Compare testing methods, pick the right one, and see how tests fit
+    measurement.
   robots: index
 next:
   description: ''
