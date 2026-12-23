@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn the marketing mix modeling methodology step by step, from a simple
+    additive equation to carryover effects, diminishing returns and common
+    challenges.
   robots: index
 next:
   description: ''
