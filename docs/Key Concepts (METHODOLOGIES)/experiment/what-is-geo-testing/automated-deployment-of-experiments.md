@@ -9,6 +9,10 @@ excerpt: >-
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    See how automated geo experiment deployment works on Meta and Google. Learn
+    what Lifesight does to set up, track and recover scale-up and hold-out
+    tests.
   robots: index
 ---
 This system ensures robust, fault-tolerant execution of geo experiments across Meta and Google. It automates the complex processes of entity duplication, targeting modification, budget redistribution, and synchronized activation while maintaining full visibility, tracking, and recovery through comprehensive logging and data storage.
