@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Lifesight MCP
-  description: Learn about Lifesight MCP
+  description: >-
+    Learn how the Lifesight MCP server connects Claude or ChatGPT to your
+    workspace, so you can ask about models, budgets and ad performance in plain
+    language.
   keywords:
     - Lifesight MCP
   robots: index
