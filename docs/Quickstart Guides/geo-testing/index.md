@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Lifesight Geo Experiment
+  description: >-
+    Learn how geo experiments in Lifesight measure the true incremental impact
+    of your marketing. Choose how to test a change and get results you can act
+    on.
   keywords:
     - Lifesight Geo Experiment
   robots: noindex
