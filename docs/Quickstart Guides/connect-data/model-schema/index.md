@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: 'Model Schema: decide what your model gets to see'
+  description: >-
+    Learn what a model schema is in Lifesight and how to create one in four
+    steps. Define the outcome, paid media and context your marketing model
+    should use.
   keywords:
     - Lifesight model schema
 ---
