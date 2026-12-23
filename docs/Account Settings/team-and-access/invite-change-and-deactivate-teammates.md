@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Invite, Change, and deactivate Teammates in Lifesight
+  description: >-
+    Learn how to invite teammates to your Lifesight workspace, change the role
+    someone holds, deactivate access, and manage invitations that are still
+    pending.
   keywords:
     - Lifesight Team invites
   robots: index
