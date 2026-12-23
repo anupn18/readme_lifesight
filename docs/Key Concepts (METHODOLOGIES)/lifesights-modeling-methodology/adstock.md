@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what adstock is and how it models the carryover effect of advertising.
+    Covers the adstock formula, geometric and Weibull types, and choosing a
+    model.
   robots: index
 next:
   description: ''
