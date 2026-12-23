@@ -3,6 +3,10 @@ title: Glossary
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Look up footfall attribution terms used in Lifesight Visits, including
+    impressions, clicks, visits and unique reach, with a plain definition for
+    each one.
   robots: index
 ---
 - Impressions: The total number of impression tracker fires throughout the campaign.​
