@@ -4,6 +4,10 @@ excerpt: A record of every change Deploy has applied, what it was, and who made 
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Use Deploy logs in Lifesight to audit every applied budget change. See what
+    changed, who made it, and whether it came from a recommendation or a manual
+    edit.
   robots: index
 ---
 Logs gives you a full, auditable record of every change Deploy makes to your campaigns, so your team can always trace a budget move back to who made it and why. Whether a change came from a recommendation or from a value you typed yourself, the Logs tab keeps a transparent record of it.
