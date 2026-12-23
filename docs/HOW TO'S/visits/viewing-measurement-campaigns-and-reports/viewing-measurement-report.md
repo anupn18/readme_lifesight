@@ -3,6 +3,10 @@ title: Viewing Measurement Report
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Learn how to view a footfall measurement report in Lifesight. See which
+    partners, platforms, publishers, creatives and devices drive more store
+    visits.
   robots: index
 ---
 **Viewing Measurement Report**
