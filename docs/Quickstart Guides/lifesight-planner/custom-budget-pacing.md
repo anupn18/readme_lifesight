@@ -6,8 +6,9 @@ hidden: false
 metadata:
   title: Custom Budget Pacing
   description: >-
-    Align your monthly spend with seasonality, promotions, and media
-    commitments.
+    Use custom budget pacing in Lifesight Planner to spread spend across months.
+    Match seasonality, promotions and media commitments with monthly limits by
+    channel.
   keywords:
     - Lifesight Custom Budget Pacing
   robots: noindex
