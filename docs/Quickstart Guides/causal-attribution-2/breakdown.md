@@ -10,9 +10,9 @@ metadata:
     Breakdown: Causal attribution across channels, tactics, campaigns, and ad
     sets
   description: >-
-    See incremental performance at every level of your marketing hierarchy.
-    Drill from channels into tactics, campaigns, and ad sets, compare actual
-    spend against plan, and act on scale, maintain, or reduce recommendations.
+    Use the attribution breakdown to drill from channels into tactics, campaigns
+    and ad sets, compare spend with plan, and see what to scale, maintain or
+    reduce.
   keywords:
     - causal attribution breakdown
     - incremental revenue by channel
