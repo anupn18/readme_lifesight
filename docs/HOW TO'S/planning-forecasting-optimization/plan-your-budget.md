@@ -5,7 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to plan an optimal marketing budget in Lifesight. Follow the steps
+    to split spend across channels and work toward your forecasted revenue goal.
   robots: index
 next:
   description: ''
