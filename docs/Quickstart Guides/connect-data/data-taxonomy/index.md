@@ -7,6 +7,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: 'Data Taxonomy: Turn campaign names into a structure you can measure on'
+  description: >-
+    Use a marketing data taxonomy to group campaigns into tactics such as
+    prospecting or retargeting, find unclassified spend, and measure what each
+    one achieves.
   keywords:
     - Lifesight Data Taxonomy
 ---
