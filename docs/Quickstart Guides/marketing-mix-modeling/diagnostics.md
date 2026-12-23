@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Diagnostics
+  description: >-
+    Use MMM diagnostics in Lifesight to judge how far to trust your model.
+    Review fit, validation, channel response and calibration evidence before
+    promoting it.
   keywords:
     - Lifesight MMM Diagnostics
   robots: noindex
