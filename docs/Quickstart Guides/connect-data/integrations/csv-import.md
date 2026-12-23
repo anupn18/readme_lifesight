@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Lifesight CSV Import
+  description: >-
+    Use CSV import to add offline sales, sponsorships and other spend that has
+    no connector. Learn how to prepare, upload, replace and troubleshoot your
+    file.
   keywords:
     - Lifesight CSV Import
 ---
