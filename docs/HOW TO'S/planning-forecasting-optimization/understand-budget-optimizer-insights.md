@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to read budget optimizer insights in Lifesight. See how
+    constraints shape your allocation, and how saturation and diminishing curves
+    differ.
   robots: index
 next:
   description: ''
