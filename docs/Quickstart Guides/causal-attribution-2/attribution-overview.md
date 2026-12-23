@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: 'Overview: separate reported revenue from incremental revenue'
+  description: >-
+    Use the attribution overview to compare platform-reported and incremental
+    revenue, check pacing against your plan, and decide where the next dollar
+    goes.
   keywords:
     - Lifesight Attribution Overview
   robots: noindex
