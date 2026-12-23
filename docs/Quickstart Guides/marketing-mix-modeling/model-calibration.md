@@ -8,6 +8,10 @@ deprecated: false
 hidden: false
 metadata:
   title: 'Model Calibration: Make the model agree with your experiments'
+  description: >-
+    Learn how MMM calibration works in Lifesight. Add evidence from your
+    experiments, confirm it was applied, and keep channel estimates in line with
+    test results.
   keywords:
     - Lifesight Model Calibration
   robots: noindex
