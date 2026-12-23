@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn the difference between marketing effectiveness and ROI in a marketing
+    mix model, how each one is calculated, and how to read them for your
+    channels.
   robots: index
 next:
   description: ''
