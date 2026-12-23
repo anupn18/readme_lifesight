@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 icon: far fa-buildings
 metadata:
+  description: >-
+    Learn how footfall attribution works in Lifesight Visits. Use location data
+    to measure how your ad campaigns drive in-store visits and improve your
+    spend.
   robots: index
 ---
 Lifesight's Measurement module helps marketers and advertisers to measure the impact of the ad campaigns on in-store visits using the best location data available. It helps to to measure the true value of marketing investment by optimizing the omni-channel digital campaigns based on physical world footfall analysis.
