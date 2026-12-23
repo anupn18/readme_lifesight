@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Lifesight X StackAdapt
+  description: >-
+    Set up the StackAdapt integration with an API key to measure native,
+    display, video, CTV and audio spend in Lifesight. Covers key setup and
+    troubleshooting.
   keywords:
     - Lifesight
     - StackAdapt
