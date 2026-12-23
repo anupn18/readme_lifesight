@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    See how Lifesight approaches GDPR compliance, including lawfulness,
+    transparency, data minimization and purpose limitation, and respects
+    individual rights.
   robots: index
 next:
   description: ''
