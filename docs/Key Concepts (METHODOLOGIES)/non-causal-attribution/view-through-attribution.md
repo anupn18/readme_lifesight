@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how view-through attribution credits ad views that got no click but
+    led to direct or organic conversions. See the assumptions and steps
+    Lifesight uses.
   robots: index
 next:
   description: ''
