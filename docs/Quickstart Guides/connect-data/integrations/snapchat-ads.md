@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Lifesight X Snapchat
+  description: >-
+    Set up the Snapchat Ads integration to measure vertical video and AR spend
+    in Lifesight. See what data syncs, what you need first, and how to fix
+    errors.
   keywords:
     - Lifesight
     - Snapchat
