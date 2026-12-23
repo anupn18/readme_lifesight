@@ -3,6 +3,10 @@ title: Measure Digital Campaigns
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Learn how to measure store visits from digital campaigns in Lifesight.
+    Create a visits tracker, choose partners and places, and add your click
+    tracker.
   robots: index
 ---
 # Creating a Visits Tracker
