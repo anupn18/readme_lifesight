@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Lifesight X Google Sheets
+  description: >-
+    Set up the Google Sheets integration so data your team maintains by hand
+    refreshes in Lifesight on a schedule. Covers sheet prep, linking and common
+    fixes.
   keywords:
     - Lifesight Google sheets
 ---
