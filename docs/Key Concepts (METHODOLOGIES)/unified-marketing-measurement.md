@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: What is Unified Marketing Measurement
+  description: >-
+    Learn what unified marketing measurement is and why one method is not
+    enough. See how MMM, incrementality testing and causal attribution work as
+    one system.
   keywords:
     - Unified Marketing Measurement
   robots: index
