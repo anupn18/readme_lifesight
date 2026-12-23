@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to measure a new marketing channel when your MMM has no history
+    for it. See how incrementality testing isolates its effect and avoids wasted
+    spend.
   robots: index
 next:
   description: ''
