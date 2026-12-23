@@ -3,6 +3,10 @@ title: 'Understanding Causal DAGs: A Strategic Evolution in Marketing Mix Modeli
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Understand causal DAGs in marketing mix modeling. See how Lifesight uses
+    business graphs and model graphs to map relationships between channels and
+    outcomes.
   robots: index
 ---
 ## Introduction
