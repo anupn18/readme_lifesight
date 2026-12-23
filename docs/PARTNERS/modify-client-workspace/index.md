@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how agency admins can modify a client workspace in Lifesight by using
+    APIs to hide or show modules and control exactly what each brand is able to
+    see.
   robots: index
 next:
   description: ''
