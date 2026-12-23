@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Lifesight X RTB
+  description: >-
+    Set up the RTB House integration to see what personalized retargeting really
+    returns. Learn what data Lifesight syncs, how to connect, and how to fix
+    issues.
   keywords:
     - Lifesight
     - RTB
