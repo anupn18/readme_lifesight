@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Connect your Data to Start Running Models
+  description: >-
+    Connect your marketing data to Lifesight in four steps: integrations, data
+    transformation, data taxonomy and model schema, so your models run on clean
+    inputs.
   keywords:
     - Lifesight
     - Data
