@@ -5,7 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how agencies onboard new clients in Lifesight, from contract and data
+    privacy compliance to setting up a workspace for each brand they manage.
   robots: index
 next:
   description: ''
