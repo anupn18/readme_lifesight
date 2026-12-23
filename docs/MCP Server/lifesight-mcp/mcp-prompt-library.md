@@ -8,8 +8,9 @@ hidden: false
 metadata:
   title: Lifesight MCP Prompt Library
   description: >-
-    A copy-paste prompt library for using Lifesight MCP to answer planning,
-    channel, anomaly, executive, methodology, and BFCM questions.
+    Copy ready-made prompts from the Lifesight MCP prompt library. Find
+    questions for channel deep-dives, diagnostics, budget planning and executive
+    reporting.
   keywords:
     - Lifesight MCP Prompt Library
   robots: index
