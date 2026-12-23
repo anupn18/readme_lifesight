@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what estimation error is, the main types and sources, and how to
+    quantify it. See how Lifesight calculates it and what you can do to reduce
+    it.
   robots: index
 next:
   description: ''
