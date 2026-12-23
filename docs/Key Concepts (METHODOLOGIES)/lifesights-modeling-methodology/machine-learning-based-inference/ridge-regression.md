@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how ridge regression works in marketing mix modeling. See how the
+    lambda penalty shrinks coefficients to limit multicollinearity and
+    overfitting.
   robots: index
 next:
   description: ''
