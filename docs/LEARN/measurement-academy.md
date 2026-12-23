@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Measurement Academy
-  description: Learn the fundamentals of modern marketing measurement
+  description: >-
+    Join Lifesight's free, self-paced Measurement Academy. Learn how
+    incrementality testing, marketing mix modeling and calibrated attribution
+    work together.
   keywords:
     - Measurement Academy
   robots: index
