@@ -8,9 +8,9 @@ hidden: false
 metadata:
   title: Create, organize and share Artifacts in Lifesight
   description: >-
-    Build live dashboards, reports and decks from your workspace data, upload
-    the files you already have, and keep them all in one library your team can
-    share.
+    Use Artifacts in Lifesight to build live dashboards, reports and decks from
+    your workspace data, upload existing files, and share it all from one
+    library.
   keywords:
     - Lifesight
     - Artifacts
