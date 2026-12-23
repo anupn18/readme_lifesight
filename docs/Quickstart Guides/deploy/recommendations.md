@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Deploy Recommendations
+  description: >-
+    See how budget recommendations work in Lifesight Deploy. Learn where they
+    come from, which campaigns and ad sets get one, and how to read and apply
+    them.
   robots: index
 ---
 Deploy Recommendations tell you exactly where to move budget, so each campaign and ad set spends in line with what it actually returns. Deploy shows one recommendation per entity (a campaign or an ad set): Scale, Reduce or Maintain, with an amount. This page covers where those recommendations come from, what governs them, and who can apply them.
