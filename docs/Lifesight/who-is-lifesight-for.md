@@ -7,7 +7,10 @@ link:
   new_tab: false
 metadata:
   title: Who is Lifesight For?
-  description: See if Lifesight is a fit for you and your organization
+  description: >-
+    See who Lifesight is for, from finance and marketing leaders to channel
+    teams. Check your fit by role, industry and data readiness, and pick a
+    starting point.
   keywords:
     - Lifesight customers
   robots: index
