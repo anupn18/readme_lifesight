@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Share of search
+  description: >-
+    Track share of search in Lifesight to see how much of your category's Google
+    demand goes to your brand compared with up to 10 competitors. Includes
+    setup.
   keywords:
     - Share of search
   robots: index
