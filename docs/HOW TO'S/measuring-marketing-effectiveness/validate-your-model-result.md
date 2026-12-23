@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to validate MMM accuracy with conversion lift studies,
+    out-of-sample validation, budget optimization tests and backtesting before
+    you rely on it.
   robots: index
 next:
   description: ''
