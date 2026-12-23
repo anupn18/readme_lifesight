@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Set up your profile and preferences
+  description: >-
+    Set up your Lifesight profile and preferences. Choose a persona that fits
+    your work, hide modules you never open, and request access to the ones you
+    need.
   keywords:
     - Lifesight profile setup
   robots: index
