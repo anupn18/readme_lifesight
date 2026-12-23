@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn why causality in marketing mix modeling needs more than trends and
+    patterns, and how data is combined with causal assumptions to support
+    inference.
   robots: index
 next:
   description: ''
