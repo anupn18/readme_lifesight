@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Build a geo experiment that proves incremental impactesign a Geo Experiment
+  description: >-
+    Learn how to build a geo experiment in Lifesight. Define what to prove, add
+    your data, choose test and control markets, and run a final check before
+    launch.
   keywords:
     - Build Lifesight Geo Experiment
   robots: noindex
