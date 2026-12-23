@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what model convergence means in marketing mix modeling and the two
+    criteria Lifesight uses to decide when a model is stable enough to be
+    reliable.
   robots: index
 next:
   description: ''
