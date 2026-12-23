@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Merging Model
+  description: >-
+    Learn how to merge marketing mix models by region, brand or business unit in
+    Lifesight. Select compatible models, classify variables, and read merged
+    results.
   keywords:
     - Lifesight model merging
   robots: noindex
