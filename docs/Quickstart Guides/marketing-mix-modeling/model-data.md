@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Data
+  description: >-
+    Run MMM data validation in Lifesight. Catch missing values, misclassified
+    variables and unexpected totals in your model's inputs before you act on
+    results.
   keywords:
     - Lifesight Model Data
   robots: noindex
