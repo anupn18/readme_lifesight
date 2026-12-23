@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Target benchmark
+  description: >-
+    Learn how to set a target benchmark in Lifesight Attribution, so pacing
+    figures and scale or reduce recommendations reflect the plan you have
+    committed to.
   robots: noindex
 ---
 The target scenario sets the plan your marketing is measured against in Attribution, so every pacing figure and recommendation reflects the goals you've committed to. It controls the benchmark, planned spend, and causal recommendations displayed in Attribution. Choosing the right scenario keeps your spend decisions tied to a plan that is current and relevant.
