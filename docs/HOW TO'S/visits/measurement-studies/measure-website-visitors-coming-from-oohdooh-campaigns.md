@@ -3,6 +3,10 @@ title: Measure website visitors coming from OOH/DOOH campaigns
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Learn how to measure website visits from OOH and DOOH campaigns in
+    Lifesight. Create a measurement, set the campaign flight, and add your
+    website domain.
   robots: index
 ---
 Once you navigate to 'Visits Module' From the Measurement main menu on the left,  Click on the 'Create Measurement' button displayed on the right top corner of the visits module.
