@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Assign tactics manually to cover your biggest spend first.
+  description: >-
+    Learn how to assign campaign tactics manually in Lifesight. Classify your
+    highest-spend campaigns first, split mixed ones, and catch partially mapped
+    spend.
   keywords:
     - Assign tactics manually
 ---
