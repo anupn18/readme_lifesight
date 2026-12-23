@@ -9,6 +9,9 @@ metadata:
   title: >-
     Interaction: See which channels lift each other and which cancel each other
     out
+  description: >-
+    Use channel interaction in Lifesight to see which marketing channels amplify
+    each other, which cannibalize results, and which budget pairings to act on.
   keywords:
     - Lifesight Channel Interaction
   robots: noindex
