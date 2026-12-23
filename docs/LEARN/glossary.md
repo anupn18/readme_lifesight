@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Lifesight Glossary
-  description: The A to Z of marketing measurement terms, explained in plain language
+  description: >-
+    Browse the marketing measurement glossary for plain-language definitions,
+    examples and ways to improve each metric, so your whole team reads results
+    alike.
   keywords:
     - Lifesight Glossary
   robots: index
