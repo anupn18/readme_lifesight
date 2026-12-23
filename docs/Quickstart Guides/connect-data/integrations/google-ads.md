@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Lifesight X Google Ads
+  description: >-
+    Set up the Google Ads integration to measure Search, Shopping, YouTube and
+    Performance Max spend in Lifesight. Covers prerequisites, steps and common
+    fixes.
   keywords:
     - Lifesight
     - Google Ads
