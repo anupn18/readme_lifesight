@@ -7,7 +7,10 @@ link:
   new_tab: false
 metadata:
   title: How Lifesight Works
-  description: From Fragmented Data to Causal Decisions
+  description: >-
+    See how Lifesight works, from model-ready data in Data OS to causal AI,
+    agents and governance, so every budget move is grounded in what marketing
+    caused.
   keywords:
     - How Lifesight Works
   robots: index
