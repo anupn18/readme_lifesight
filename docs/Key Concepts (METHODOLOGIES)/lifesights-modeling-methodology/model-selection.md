@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    See how MMM model selection works at Lifesight. Learn how thousands of
+    models are filtered by business criteria, weighted and ranked to find the
+    best one.
   robots: index
 next:
   description: ''
