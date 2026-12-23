@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how geo testing measures incremental impact by region. Follow each
+    step, from hypothesis and design to power analysis, deployment and final
+    reporting.
   robots: index
 next:
   description: ''
