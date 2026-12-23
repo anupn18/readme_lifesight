@@ -3,6 +3,10 @@ title: Viewing Measurement Campaigns
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Learn how to view and manage measurement campaigns on the Lifesight Visits
+    home page. Browse the campaign list, search for trackers, and create new
+    ones.
   robots: index
 ---
 Explore your 'Visits' home page in order to view, create and manage Measurements. Your Measurements Home page comprises the following features:
