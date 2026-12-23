@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Setup Guide ChatGPT
-  description: Connect Lifesight MCP to ChatGPT Codex in 2 minutes.
+  description: >-
+    Connect Lifesight to ChatGPT in a few steps. Install the plugin, sign in to
+    your workspace, review permissions, and learn how to disconnect and manage
+    data.
   keywords:
     - Setup Guide ChatGPT
   robots: index
