@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Test hypotheses for clear budget decisions
+  description: >-
+    Write a geo experiment hypothesis that leads to a clear budget decision.
+    Pick a common question or your own, and choose how to change your test
+    markets.
   keywords:
     - Lifesight hypothesis for experiment
   robots: noindex
