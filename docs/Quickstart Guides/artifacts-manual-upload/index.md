@@ -7,8 +7,9 @@ hidden: false
 metadata:
   title: Upload and Share Artifacts in Lifesight
   description: >-
-    Upload your dashboards, reports, and decks to Lifesight so your team can
-    find and share them right next to the data they were built from.
+    Learn how to upload reports, dashboards and decks to Lifesight Artifacts.
+    See supported file types, share with the right people, and fix common upload
+    issues.
   keywords:
     - Lifesight
     - Artifacts
