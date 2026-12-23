@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to compare budget scenarios in Lifesight using current,
+    conservative, moderate, aggressive and manual constraints within a single
+    marketing plan.
   robots: index
 next:
   description: ''
