@@ -5,7 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Find answers to common Lifesight questions: what it does, who it is for, how
+    unified marketing measurement works, what agents do, and how to get started.
   robots: index
 next:
   description: ''
