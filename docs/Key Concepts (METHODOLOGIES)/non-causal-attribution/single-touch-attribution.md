@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how single-touch attribution gives full credit to the first or last
+    touchpoint. Covers how it works, data needs, advantages, limitations and use
+    cases.
   robots: index
 next:
   description: ''
