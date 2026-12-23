@@ -3,6 +3,10 @@ title: Measurement Report
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Understand the metrics in a Lifesight footfall report, including
+    impressions, clicks, visits, unique reach, average frequency and spend, and
+    how to use them.
   robots: index
 ---
 This resource provides clear definitions and explanations for key marketing metrics used in evaluating campaign performance. It covers essential terms, offering insights into what each metric means and how it can be applied to optimize your marketing efforts. Use this guide to better understand the data behind your campaigns and make informed decisions.
