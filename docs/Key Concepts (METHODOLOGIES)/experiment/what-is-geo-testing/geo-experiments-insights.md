@@ -6,6 +6,9 @@ excerpt: >-
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Understand geo experiment metrics such as treatment spend and conversions,
+    how the post-treatment window works, and how to validate the lift you see.
   robots: index
 ---
 # Important metrics
