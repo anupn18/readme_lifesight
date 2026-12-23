@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: 'Setting up your Marketing Mix Model '
+  description: >-
+    Set up a marketing mix model in Lifesight step by step. Prepare your data,
+    map variables, choose expected effects, and configure settings for reliable
+    results.
   keywords:
     - Lifesight Marketing Mix Model
   robots: noindex
