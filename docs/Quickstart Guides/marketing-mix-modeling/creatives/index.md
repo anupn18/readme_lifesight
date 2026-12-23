@@ -5,6 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ' How Your Creatives Contribute'
+  description: >-
+    Measure creative incrementality in Lifesight. Score every ad, see which ones
+    add revenue, find wasted spend, and decide what to scale, fix or stop.
   keywords:
     - Lifesight Creatives Intelligence
   robots: noindex
