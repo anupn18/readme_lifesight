@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to choose geos for a geo experiment in the United States. Compare
+    DMAs with other geo options, and check the key requirements for reliable
+    results.
   robots: index
 next:
   description: ''
