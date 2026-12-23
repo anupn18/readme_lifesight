@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Team and Access
+  description: >-
+    Manage team access in Lifesight with preset roles, custom roles and access
+    requests, so each person can open and change only what they need for their
+    job.
   robots: index
 ---
 Give every person on your team access to exactly what they need, so they can do their job in Lifesight without seeing or changing more than they should.&#x20;
