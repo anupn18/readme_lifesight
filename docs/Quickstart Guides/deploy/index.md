@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Deploy
+  description: >-
+    Use Deploy in Lifesight to review budget and bid recommendations, apply
+    changes to your ad accounts, pause ads that lose money, and check what
+    changed.
   robots: index
 ---
 Deploy turns your promoted plan into budget and bid changes on your ad accounts. This guide shows you how to review the recommendations, apply budget and bid changes, update statuses, pause ads that are losing money, and check what changed.
