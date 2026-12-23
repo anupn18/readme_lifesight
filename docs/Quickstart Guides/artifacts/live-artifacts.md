@@ -8,8 +8,9 @@ hidden: false
 metadata:
   title: Build and share live dashboards in Lifesight
   description: >-
-    Live dashboards read your workspace data every time they open, so the
-    figures you share are always the latest.
+    Create live marketing dashboards in Lifesight that read your workspace data
+    each time they open. Build from a template, edit by asking, and share the
+    latest.
   keywords:
     - Lifesight
     - Artifacts
