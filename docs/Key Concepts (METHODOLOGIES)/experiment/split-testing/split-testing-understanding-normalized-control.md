@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what a normalized control is in split testing, and how adjusting for
+    unequal group sizes gives a fair comparison with treatment. Includes an
+    example.
   robots: index
 next:
   description: ''
