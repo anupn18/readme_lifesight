@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Setup Guide Claude
-  description: Connect Lifesight MCP to Claude in 2 minutes.
+  description: >-
+    Set up the Lifesight Connector for Claude in a few minutes. Connect
+    Claude.ai, Claude Desktop or Claude Code, see what it can do, and fix common
+    issues.
   keywords:
     - Setup Guide Claude
   robots: index
