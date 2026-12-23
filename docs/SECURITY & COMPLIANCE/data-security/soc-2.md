@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Lifesight is SOC 2 compliant. Learn how internal controls protect the
+    security, confidentiality and privacy of client data across its systems and
+    processes.
   robots: index
 next:
   description: ''
