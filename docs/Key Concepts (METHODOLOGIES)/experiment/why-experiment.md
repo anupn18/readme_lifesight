@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn why marketing experiments are the gold standard of measurement. See
+    the three levels of randomization, the biggest challenges, and an example
+    setup.
   robots: index
 next:
   description: ''
