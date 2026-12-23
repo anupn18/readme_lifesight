@@ -12,7 +12,10 @@ metadata:
     - How Lifesight Works
   robots: index
 next:
-  description: How Lifesight Works
+  description: >-
+    See how Lifesight works, from model-ready data in Data OS to causal AI,
+    agents and governance, so every budget move is grounded in what marketing
+    caused.
   pages:
     - title: Modern Measurement Playbook by Google
       type: link
