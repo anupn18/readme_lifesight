@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Lifesight X Meta Ads
+  description: >-
+    Set up the Meta Ads integration to bring Facebook and Instagram spend into
+    Lifesight. See what data syncs, what you need first, and how to fix common
+    issues.
   keywords:
     - Lifesight
     - Meta Ads
