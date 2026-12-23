@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: 'ML-based algorithms : Inference'
+  description: >-
+    See how machine learning supports MMM inference at Lifesight, using nested
+    ridge regression to handle baseline, carryover effects and diminishing
+    returns.
   robots: index
 ---
 ### The Simple Math Behind It
