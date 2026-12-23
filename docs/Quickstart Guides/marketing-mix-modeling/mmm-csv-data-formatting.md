@@ -5,6 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: CSV Data Formatting Guidelines
+  description: >-
+    Format your CSV for marketing mix modeling in Lifesight. See which fields
+    you need, how much history to include, and what to check before you upload.
   keywords:
     - Lifesight CSV Model
   robots: noindex
