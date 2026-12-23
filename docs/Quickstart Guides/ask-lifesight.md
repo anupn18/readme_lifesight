@@ -6,6 +6,10 @@ excerpt: >-
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Use Ask Lifesight to question your marketing data in plain English. Learn
+    what you can ask, how to check an answer, and how to download charts and
+    tables.
   robots: index
 ---
 **Ask Lifesight is the analyst built into every page of Lifesight.** Ask a question the way you would ask a colleague, such as "Which channels moved most last month, and why?", and Ask Lifesight reads your workspace, runs the analysis, and answers with the numbers, tables, and charts to back it up.
