@@ -6,6 +6,9 @@ excerpt: >-
 hidden: false
 metadata:
   title: ' Build a schema for Geo Experiments'
+  description: >-
+    Build a geo experiment schema in Lifesight. Define the KPI and geographic
+    dimension your test needs to measure lift against matched control regions.
   keywords:
     - Lifesight schema
 ---
