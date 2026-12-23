@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how bootstrapping estimates uncertainty in ROAS and CPA by resampling
+    your data, how it differs from traditional sampling, and how Lifesight uses
+    it.
   robots: index
 next:
   description: ''
