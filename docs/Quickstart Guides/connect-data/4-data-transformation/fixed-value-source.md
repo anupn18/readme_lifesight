@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Set a Fixed Value for Every Source
+  description: >-
+    Learn how to set a fixed value for a data source, such as a country or
+    channel missing from the file, so every row lines up with the rest of your
+    data.
   keywords:
     - Lifesight
     - Data Sources
