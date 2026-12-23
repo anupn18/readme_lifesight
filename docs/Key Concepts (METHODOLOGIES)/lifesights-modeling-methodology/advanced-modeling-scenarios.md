@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Explore advanced MMM scenarios in Lifesight: granular models for
+    campaign-level insight, hierarchical models across regions or products, and
+    nested models.
   robots: index
 next:
   description: ''
