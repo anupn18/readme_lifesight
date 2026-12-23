@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how power analysis for geo experiments works, why a power level above
+    80% is the usual aim, and how to check a test can detect a real effect
+    first.
   robots: index
 next:
   description: ''
