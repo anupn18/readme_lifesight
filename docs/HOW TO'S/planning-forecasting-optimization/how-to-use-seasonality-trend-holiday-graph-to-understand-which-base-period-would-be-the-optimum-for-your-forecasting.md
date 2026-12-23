@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to choose a forecasting base period using seasonality, trend and
+    holiday graphs in Lifesight, so your budget forecasts start from the right
+    data.
   robots: index
 next:
   description: ''
