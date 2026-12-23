@@ -5,6 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: Lifesight Time Testing Experiment
+  description: >-
+    Learn how time testing measures one channel's incremental impact. Pause, cut
+    or raise spend, then compare your KPI with a forecast from your own history.
   keywords:
     - Lifesight Time Testing Experiment
   robots: noindex
