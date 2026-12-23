@@ -7,7 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how split testing measures ad lift at the user level by comparing
+    people who see your ads with a held-out control group, and when you should
+    use it.
   robots: index
 next:
   description: ''
