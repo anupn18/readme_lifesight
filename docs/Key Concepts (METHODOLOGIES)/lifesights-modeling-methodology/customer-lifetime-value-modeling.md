@@ -5,6 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: Predictive CLTV Modeling
+  description: >-
+    Learn how predictive CLTV modeling works at Lifesight, when it applies, and
+    how forward-looking customer value feeds into measurement and optimization.
   robots: index
 ---
 ## Introduction
