@@ -7,7 +7,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Compare geo experiment methodologies. See how GeoLift combines augmented and
+    generalized synthetic control methods to give more reliable lift estimates.
   robots: index
 next:
   description: ''
