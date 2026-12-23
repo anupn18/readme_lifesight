@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: 'Contribution: Understand what each channel contributes to revenue'
+  description: >-
+    See how channel contribution breaks revenue into paid media, baseline and
+    context in Lifesight. Compare efficiency, confidence and response curves by
+    channel.
   keywords:
     - Lifesight Channel Contribution
   robots: noindex
