@@ -8,8 +8,9 @@ hidden: false
 metadata:
   title: Start an artifact from a template in Lifesight
   description: >-
-    Start from a ready-made dashboard, report or deck, built from your own
-    workspace data in a few clicks.
+    Start from marketing dashboard, report and deck templates in Lifesight.
+    Choose a layout, fill it with your workspace data, and customize it for your
+    team.
   keywords:
     - Lifesight
     - Artifacts
