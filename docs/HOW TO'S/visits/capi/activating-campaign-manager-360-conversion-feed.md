@@ -3,6 +3,9 @@ title: Activating Campaign Manager 360 Conversion Feed
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Activate the Campaign Manager 360 conversion feed for footfall measurement.
+    Set up Floodlight activity groups and track in-store visits with Lifesight.
   robots: index
 ---
 **Prerequisites**
