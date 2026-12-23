@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Ask for access, and review requests
+  description: >-
+    Learn how to request access to a Lifesight module your role does not open,
+    and how Workspace Admins review, approve or reject each access request they
+    get.
   keywords:
     - Lifesight Requests
   robots: index
