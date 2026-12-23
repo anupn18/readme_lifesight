@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Get Started with Cockpit
+  description: >-
+    Get started with the Lifesight Cockpit. See where your workspace stands,
+    understand why each card needs you, and set up a new workspace in three
+    steps.
   keywords:
     - Lifesight
     - Cockpit
