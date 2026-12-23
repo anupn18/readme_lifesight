@@ -5,6 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: Getting Started With Causal Attribution
+  description: >-
+    Get started with causal attribution in five steps. Connect ad spend, promote
+    measurement inputs, set your target plan, and review your first results.
   keywords:
     - Lifesight Attribution
   robots: noindex
