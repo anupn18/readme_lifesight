@@ -6,6 +6,10 @@ excerpt: >-
 hidden: false
 metadata:
   title: Assign tactics automatically with rules
+  description: >-
+    Learn how to assign campaign tactics with rules in Lifesight, so new
+    campaigns classify themselves. Set priorities and handle inconsistent
+    campaign names.
   keywords:
     - Lifesight Tactics
 ---
