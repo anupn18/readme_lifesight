@@ -3,6 +3,10 @@ title: ' Google Cloud Storage Integration'
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Set up the Google Cloud Storage integration for Lifesight Visits. Add your
+    GCS credentials, upload a new AdLog file, and manage imports in Data
+    Sources.
   robots: index
 ---
 ### Uploading a new AdLog file through Google Cloud Storage:
