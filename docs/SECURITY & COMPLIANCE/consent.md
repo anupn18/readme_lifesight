@@ -5,7 +5,9 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to manage user consent for data collection in Lifesight, and how
+    to handle customer data deletion requests under rules such as GDPR and CCPA.
   robots: index
 next:
   description: ''
