@@ -5,15 +5,17 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how data localization works in Lifesight. Choose a storage region at
+    workspace level on Google Cloud, and see the setup process, benefits and
+    compliance.
   robots: index
 next:
   description: ''
   pages:
     - type: link
       title: Data Localization information
-      url: >-
-        https://drive.google.com/file/d/15FhLCsz3ro0WW6W8shnXFxuZN2abFDhK/view?usp=sharing
+      url: https://drive.google.com/file/d/15FhLCsz3ro0WW6W8shnXFxuZN2abFDhK/view?usp=sharing
 ---
 ## Overview
 
