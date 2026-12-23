@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: 'Data readiness: Check your data before your model trains'
+  description: >-
+    Run MMM data readiness checks before your model trains. See what blocks it,
+    how well your data measures each paid channel, and set a starting
+    configuration.
   robots: index
 ---
 Data readiness checks your marketing mix model's input data before it trains, so you find problems in minutes instead of after a failed run. It shows what blocks your model, how well your data can measure each paid channel, and sets your model's starting configuration from what it finds.
