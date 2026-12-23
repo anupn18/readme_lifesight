@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn what interaction effects are in marketing mix modeling, how one
+    channel can amplify or reduce the impact of another, and why they matter for
+    budgets.
   robots: index
 next:
   description: ''
