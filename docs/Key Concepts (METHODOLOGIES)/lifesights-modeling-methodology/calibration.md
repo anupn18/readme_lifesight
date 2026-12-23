@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn why MMM calibration matters and how experiments bring model
+    predictions closer to causal results. See which channels to calibrate and
+    how to do it.
   robots: index
 next:
   description: ''
