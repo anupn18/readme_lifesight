@@ -7,6 +7,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Geo Experiment Insights
+  description: >-
+    Learn how to read geo experiment results in Lifesight. Track a live test,
+    compare treatment markets with a synthetic control, and act on credible
+    lift.
   keywords:
     - Lifesight Geo Experiment Insights
   robots: noindex
