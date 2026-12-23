@@ -4,6 +4,10 @@ excerpt: Find out what a channel truly drives, without splitting by region.
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Build a time test in Lifesight in four steps: setup, data, design and
+    review. Check history and file format needs, plus the smallest lift you can
+    detect.
   robots: index
 ---
 A time test in Lifesight has four steps: Setup, Data, Design and Review. In Setup, you pick the channel, the KPI, and whether to pause, cut or raise spend. In Data, you upload your KPI history. Design shows the smallest lift the test can detect and how long it should run. Review lets you check every setting before the test starts.
