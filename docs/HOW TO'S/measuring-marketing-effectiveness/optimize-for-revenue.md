@@ -5,7 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: ''
-  description: ''
+  description: >-
+    Learn how to optimize your media mix for a revenue target in Lifesight.
+    Follow the steps to align your plan with your goal and adjust it as results
+    come in.
   robots: index
 next:
   description: ''
