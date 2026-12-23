@@ -5,6 +5,10 @@ deprecated: false
 hidden: false
 metadata:
   title: Permission Matrix
+  description: >-
+    Use the Lifesight permission matrix to check what each role can open and
+    change, module by module, before you invite a teammate or change someone's
+    role.
   robots: index
 ---
 ## How to read this matrix
