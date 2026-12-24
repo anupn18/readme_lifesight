@@ -63,8 +63,6 @@ When you connect, TikTok shows a list of permissions for the **Lifesight Marketi
 | **Ads management > Ad**                            | Reads what each ad is: its format, text, call to action, landing page and the video it uses. Lets Lifesight pause or resume an ad when you apply that change.                                                                                                                                                                                   | Creatives shows results for each ad, but not the creative behind it.                                 |
 | **Creative management > Video management**         | Reads the cover image and preview of the videos used in your ads, so Creatives can show each creative. Lifesight does not upload, edit or delete creative assets, and the only option inside is **Read video library**.                                                                                                                         | Creatives shows no thumbnails or previews for video ads.                                             |
 
-**Campaign**, **Ad group** and **Ad** each open into several options, including a read option (for example **Read Ad Groups**) and a create and update option (for example **Create and update ad groups**). Keep them all ticked. The read option is what brings budgets and creative details into Lifesight. The create and update option is what lets a change you apply in Deploy reach TikTok. With only the read options, Lifesight still shows budgets and creative details, but TikTok refuses those changes. If you do not plan to use Deploy, the minimum is the read option under each of **Campaign**, **Ad group** and **Ad**.
-
 <Callout icon="🚧" theme="warn">
   ### Without Campaign and Ad group, budgets are not brought in
 
@@ -77,12 +75,6 @@ When you connect, TikTok shows a list of permissions for the **Lifesight Marketi
   ### Keep the whole Ads management group ticked
 
   The simplest and safest choice is to leave the whole **Ads management** group ticked instead of picking items inside it. Lifesight uses **Campaign**, **Ad group** and **Ad** from it today. The full group is also the setting confirmed to work for Smart+ campaigns, where Lifesight reads the creatives inside each Smart+ ad, and it includes the recommended items below.
-</Callout>
-
-<Callout icon="📘" theme="info">
-  ### Geo holdout and scale-up experiments
-
-  Geo experiments need no extra TikTok permission. The ones above already cover them: **Reporting** for results by market, and **Campaign** and **Ad group** for reading or changing where an ad group runs and how much it spends.
 </Callout>
 
 ### Recommended, to avoid reconnecting later
@@ -193,29 +185,22 @@ TikTok Ads now appears on the **Integrations** page with the status **Syncing**.
 
 ## Troubleshooting
 
-**I don't see any accounts on Select Accounts.**<br />
-The TikTok login you used has no access to an ad account. Connect again, click **Switch account** on TikTok's permission screen, and choose a login with Admin or Operator access to the ad account.
-
-**Spend is syncing, but budgets or creative details are missing.**<br />
-**Ads management** was not granted when TikTok Ads was connected. Reconnect and keep the whole **Ads management** group ticked.
-
-**TikTok Ads shows Partially synced, or Cockpit flags it as an error.**<br />
-Part of the sync was skipped because a permission was not granted, most often **Campaign**, **Ad group** or **Ad** under **Ads management**. Spend and performance are not affected. If you left those permissions out on purpose, you can ignore the message. If you want budgets or creative details, reconnect and tick them. If spend also looks out of date, contact support.
-
-**Creatives shows no thumbnails or previews.**<br />
-**Creative management > Video management** was not granted. Reconnect and keep it ticked.
-
-**A change I applied in Deploy was refused.**<br />
-Either the manage options under **Campaign** and **Ad group** were not granted, or the TikTok login that connected has view-only access to the ad account. Reconnect with a login that has Admin or Operator access and keep every option under **Campaign**, **Ad group** and **Ad** ticked.
-
-**Image ads or ads made from TikTok posts have no preview.**<br />
-Lifesight shows previews for video ads only at the moment.
-
-**My TikTok Shop GMV Max spend is missing.**<br />
-Lifesight does not bring in GMV Max campaigns yet.
-
-**TikTok Ads has stopped syncing.**<br />
-Lifesight's access may have been removed in TikTok, or the login that connected may have lost access to the ad account. Reconnect from **Data > Integrations**. If the problem continues for more than a day, contact support with the integration name and the time the errors started.
+1. **I don't see any accounts on Select Accounts.**<br />
+   The TikTok login you used has no access to an ad account. Connect again, click **Switch account** on TikTok's permission screen, and choose a login with Admin or Operator access to the ad account.<br />
+2. **Spend is syncing, but budgets or creative details are missing.**<br />
+   **Ads management** was not granted when TikTok Ads was connected. Reconnect and keep the whole **Ads management** group ticked.<br />
+3. **TikTok Ads shows Partially synced, or Cockpit flags it as an error.**<br />
+   Part of the sync was skipped because a permission was not granted, most often **Campaign**, **Ad group** or **Ad** under **Ads management**. Spend and performance are not affected. If you left those permissions out on purpose, you can ignore the message. If you want budgets or creative details, reconnect and tick them. If spend also looks out of date, contact support.<br />
+4. **Creatives shows no thumbnails or previews.**<br />
+   **Creative management > Video management** was not granted. Reconnect and keep it ticked.<br />
+5. **A change I applied in Deploy was refused.**<br />
+   Either the manage options under **Campaign** and **Ad group** were not granted, or the TikTok login that connected has view-only access to the ad account. Reconnect with a login that has Admin or Operator access and keep every option under **Campaign**, **Ad group** and **Ad** ticked.<br />
+6. **Image ads or ads made from TikTok posts have no preview.**<br />
+   Lifesight shows previews for video ads only at the moment.<br />
+7. **My TikTok Shop GMV Max spend is missing.**<br />
+   Lifesight does not bring in GMV Max campaigns yet.<br />
+8. **TikTok Ads has stopped syncing.**<br />
+   Lifesight's access may have been removed in TikTok, or the login that connected may have lost access to the ad account. Reconnect from **Data > Integrations**. If the problem continues for more than a day, contact support with the integration name and the time the errors started.
 
 ## Next up
 
